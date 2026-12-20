@@ -1,0 +1,18 @@
+# Dependencies for the project.
+# Versions match what is installed in .venv.
+# Add new packages here only when code actually starts using them.
+
+# Local neural text-to-speech for narration (voice models live in voices/models/)
+piper-tts==1.9.2
+
+# Loads API keys and settings from the .env file
+python-dotenv==1.2.4
+
+# Claude API client for lesson generation (src/content/generator.py)
+anthropic==2.23.0
+
+# JSON Schema validation of generated episodes (src/content/validator.py)
+jsonschema==4.26.0
+
+# Test runner: python -m pytest
+pytest==9.2.0

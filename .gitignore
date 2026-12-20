@@ -1,0 +1,60 @@
+# --- Python environment ---
+.venv/
+
+# --- Secrets ---
+.env
+
+# --- Python bytecode and caches ---
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# --- Temporary files ---
+*.tmp
+*.temp
+*.bak
+*.swp
+*~
+tmp/
+temp/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# --- Logs (keep the folder) ---
+logs/*
+!logs/.gitkeep
+*.log
+
+# --- Downloaded Piper voice models (keep the folder) ---
+voices/models/*
+!voices/models/.gitkeep
+
+# --- Generated narration (keep the folder) ---
+voices/generated/*
+!voices/generated/.gitkeep
+
+# --- Final exports (keep the folders) ---
+output/long-form/*
+!output/long-form/.gitkeep
+output/shorts/*
+!output/shorts/.gitkeep
+
+# --- Large audio/video files anywhere (e.g. inside episodes/) ---
+*.wav
+*.mp3
+*.flac
+*.ogg
+*.m4a
+*.aac
+*.mp4
+*.mov
+*.mkv
+*.webm
+*.avi
+
+# --- Kdenlive proxy and cache files ---
+*.kdenlive.bak
+proxy/

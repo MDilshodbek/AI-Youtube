@@ -1,0 +1,293 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://ai-youtube.local/schemas/episode_schema.json",
+  "title": "Vocabulary episode",
+  "description": "One 8-minute English vocabulary lesson teaching exactly 5 words.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "episode",
+    "title",
+    "level",
+    "created_at",
+    "input_words",
+    "words",
+    "story",
+    "structure",
+    "scenes",
+    "recap_quiz",
+    "youtube_metadata"
+  ],
+  "properties": {
+    "schema_version": { "type": "string", "const": "1.0" },
+    "episode": { "type": "integer", "minimum": 1 },
+    "title": { "$ref": "#/$defs/text", "maxLength": 100 },
+    "level": { "$ref": "#/$defs/text", "maxLength": 20 },
+    "created_at": { "type": "string", "format": "date-time", "minLength": 1 },
+    "input_words": {
+      "type": "array",
+      "minItems": 5,
+      "maxItems": 5,
+      "items": { "$ref": "#/$defs/text" }
+    },
+    "words": {
+      "type": "array",
+      "minItems": 5,
+      "maxItems": 5,
+      "items": { "$ref": "#/$defs/word" }
+    },
+    "story": { "$ref": "#/$defs/story" },
+    "structure": {
+      "type": "array",
+      "minItems": 6,
+      "maxItems": 6,
+      "items": { "$ref": "#/$defs/structure_section" }
+    },
+    "scenes": {
+      "type": "array",
+      "minItems": 15,
+      "maxItems": 40,
+      "items": { "$ref": "#/$defs/scene" }
+    },
+    "recap_quiz": {
+      "type": "array",
+      "minItems": 3,
+      "maxItems": 6,
+      "items": { "$ref": "#/$defs/quiz_question" }
+    },
+    "youtube_metadata": { "$ref": "#/$defs/youtube_metadata" }
+  },
+  "$defs": {
+    "text": {
+      "description": "Any non-empty string.",
+      "type": "string",
+      "minLength": 1
+    },
+    "timestamp": {
+      "description": "Video time as m:ss or mm:ss, e.g. 4:25.",
+      "type": "string",
+      "pattern": "^[0-9]{1,2}:[0-5][0-9]$"
+    },
+    "section": {
+      "type": "string",
+      "enum": ["hook", "intro", "vocabulary", "story", "recap_quiz", "outro"]
+    },
+    "word": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "word",
+        "part_of_speech",
+        "meaning",
+        "pronunciation",
+        "common_mistakes",
+        "examples",
+        "synonyms",
+        "collocations",
+        "narration"
+      ],
+      "properties": {
+        "word": { "$ref": "#/$defs/text", "maxLength": 40 },
+        "part_of_speech": {
+          "type": "string",
+          "enum": [
+            "noun",
+            "verb",
+            "adjective",
+            "adverb",
+            "preposition",
+            "conjunction",
+            "pronoun",
+            "interjection",
+            "phrasal verb",
+            "idiom"
+          ]
+        },
+        "meaning": { "$ref": "#/$defs/text", "maxLength": 120 },
+        "pronunciation": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["ipa", "respelling", "stressed_syllable"],
+          "properties": {
+            "ipa": {
+              "description": "IPA between slashes, e.g. /ɪɡˈzɔːstɪd/.",
+              "type": "string",
+              "pattern": "^/[^/]+/$"
+            },
+            "respelling": {
+              "description": "Simple respelling with the stressed syllable in capitals, e.g. ig-ZAW-stid.",
+              "$ref": "#/$defs/text",
+              "maxLength": 40
+            },
+            "stressed_syllable": { "$ref": "#/$defs/text", "maxLength": 15 }
+          }
+        },
+        "common_mistakes": {
+          "type": "array",
+          "minItems": 1,
+          "maxItems": 3,
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["type", "mistake", "correction", "explanation"],
+            "properties": {
+              "type": {
+                "type": "string",
+                "enum": ["pronunciation", "usage", "spelling", "grammar"]
+              },
+              "mistake": { "$ref": "#/$defs/text" },
+              "correction": { "$ref": "#/$defs/text" },
+              "explanation": { "$ref": "#/$defs/text", "maxLength": 250 }
+            }
+          }
+        },
+        "examples": {
+          "description": "Three example sentences, from easiest to hardest.",
+          "type": "array",
+          "minItems": 3,
+          "maxItems": 3,
+          "items": { "$ref": "#/$defs/text", "maxLength": 200 }
+        },
+        "synonyms": {
+          "type": "array",
+          "minItems": 2,
+          "maxItems": 3,
+          "uniqueItems": true,
+          "items": { "$ref": "#/$defs/text" }
+        },
+        "collocations": {
+          "type": "array",
+          "minItems": 2,
+          "maxItems": 3,
+          "uniqueItems": true,
+          "items": { "$ref": "#/$defs/text" }
+        },
+        "narration": { "$ref": "#/$defs/text" }
+      }
+    },
+    "story": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "title",
+        "script",
+        "word_count",
+        "estimated_duration_seconds",
+        "characters",
+        "word_usage"
+      ],
+      "properties": {
+        "title": { "$ref": "#/$defs/text", "maxLength": 100 },
+        "script": { "$ref": "#/$defs/text" },
+        "word_count": { "type": "integer", "minimum": 1 },
+        "estimated_duration_seconds": { "type": "integer", "minimum": 1 },
+        "characters": {
+          "type": "array",
+          "minItems": 2,
+          "maxItems": 4,
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["name", "description"],
+            "properties": {
+              "name": { "$ref": "#/$defs/text" },
+              "description": {
+                "description": "Fixed visual description reused in every visual_prompt.",
+                "$ref": "#/$defs/text"
+              }
+            }
+          }
+        },
+        "word_usage": {
+          "type": "array",
+          "minItems": 5,
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["word", "sentence"],
+            "properties": {
+              "word": { "$ref": "#/$defs/text" },
+              "sentence": { "$ref": "#/$defs/text" }
+            }
+          }
+        }
+      }
+    },
+    "structure_section": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["section", "start_time", "end_time"],
+      "properties": {
+        "section": { "$ref": "#/$defs/section" },
+        "start_time": { "$ref": "#/$defs/timestamp" },
+        "end_time": { "$ref": "#/$defs/timestamp" }
+      }
+    },
+    "scene": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "scene_id",
+        "section",
+        "start_time",
+        "duration_seconds",
+        "narration",
+        "on_screen_text",
+        "visual_prompt",
+        "target_words"
+      ],
+      "properties": {
+        "scene_id": { "type": "integer", "minimum": 1 },
+        "section": { "$ref": "#/$defs/section" },
+        "start_time": { "$ref": "#/$defs/timestamp" },
+        "duration_seconds": { "type": "integer", "minimum": 2, "maximum": 60 },
+        "narration": { "$ref": "#/$defs/text" },
+        "on_screen_text": { "$ref": "#/$defs/text", "maxLength": 120 },
+        "visual_prompt": { "$ref": "#/$defs/text", "minLength": 40 },
+        "target_words": {
+          "type": "array",
+          "maxItems": 5,
+          "uniqueItems": true,
+          "items": { "$ref": "#/$defs/text" }
+        }
+      }
+    },
+    "quiz_question": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["question", "options", "answer"],
+      "properties": {
+        "question": { "$ref": "#/$defs/text" },
+        "options": {
+          "type": "array",
+          "minItems": 2,
+          "maxItems": 4,
+          "uniqueItems": true,
+          "items": { "$ref": "#/$defs/text" }
+        },
+        "answer": {
+          "description": "Must be exactly one of the options.",
+          "$ref": "#/$defs/text"
+        }
+      }
+    },
+    "youtube_metadata": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["title", "description", "tags", "thumbnail_prompt"],
+      "properties": {
+        "title": { "$ref": "#/$defs/text", "maxLength": 100 },
+        "description": { "$ref": "#/$defs/text", "maxLength": 5000 },
+        "tags": {
+          "type": "array",
+          "minItems": 5,
+          "maxItems": 20,
+          "uniqueItems": true,
+          "items": { "$ref": "#/$defs/text", "maxLength": 30 }
+        },
+        "thumbnail_prompt": { "$ref": "#/$defs/text", "minLength": 40 }
+      }
+    }
+  }
+}
