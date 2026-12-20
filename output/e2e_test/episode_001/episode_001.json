@@ -1,0 +1,621 @@
+{
+  "schema_version": "1.0",
+  "status": "assets_ready",
+  "episode": 1,
+  "title": "Exhausted, Awkward, Generous, Whisper, Stubborn: 5 English Words in a Funny Story",
+  "level": "B1-B2",
+  "created_at": "2026-12-20T13:52:48+00:00",
+  "input_words": [
+    "Exhausted",
+    "Awkward",
+    "Generous",
+    "Whisper",
+    "Stubborn"
+  ],
+  "words": [
+    {
+      "word": "Exhausted",
+      "part_of_speech": "adjective",
+      "meaning": "Extremely tired, with no energy left at all.",
+      "pronunciation": {
+        "ipa": "/ɪɡˈzɔːstɪd/",
+        "respelling": "ig-ZAW-stid",
+        "stressed_syllable": "ZAW"
+      },
+      "common_mistakes": [
+        {
+          "type": "pronunciation",
+          "mistake": "ek-SAW-sted",
+          "correction": "ig-ZAW-stid",
+          "explanation": "The 'x' sounds like 'gz', and the 'h' is silent."
+        },
+        {
+          "type": "grammar",
+          "mistake": "I'm very exhausted.",
+          "correction": "I'm completely exhausted.",
+          "explanation": "Exhausted already means 'very tired', so use 'completely' or 'totally', not 'very'."
+        },
+        {
+          "type": "spelling",
+          "mistake": "exausted",
+          "correction": "exhausted",
+          "explanation": "Don't forget the silent 'h' after the 'x'."
+        }
+      ],
+      "examples": [
+        "I'm exhausted after work.",
+        "After the long flight, we were too exhausted to unpack.",
+        "She felt completely exhausted, but she still finished the report before midnight."
+      ],
+      "synonyms": [
+        "worn out",
+        "drained",
+        "very tired"
+      ],
+      "collocations": [
+        "completely exhausted",
+        "feel exhausted",
+        "physically exhausted"
+      ],
+      "narration": "Word number one: exhausted. Exhausted means extremely tired, with no energy left. Say it with me: ig-ZAW-stid. The h is silent! And remember, don't say very exhausted. Say completely exhausted."
+    },
+    {
+      "word": "Awkward",
+      "part_of_speech": "adjective",
+      "meaning": "Uncomfortable or embarrassing, so people don't know what to say or do.",
+      "pronunciation": {
+        "ipa": "/ˈɔːkwərd/",
+        "respelling": "AWK-werd",
+        "stressed_syllable": "AWK"
+      },
+      "common_mistakes": [
+        {
+          "type": "pronunciation",
+          "mistake": "ah-kuh-WARD",
+          "correction": "AWK-werd",
+          "explanation": "It has only two syllables, and the stress is on the first one."
+        },
+        {
+          "type": "spelling",
+          "mistake": "akward",
+          "correction": "awkward",
+          "explanation": "There are two w's: aw-k-w-ard."
+        }
+      ],
+      "examples": [
+        "That was an awkward moment.",
+        "I felt awkward because I didn't know anyone at the party.",
+        "There was an awkward silence after he asked how old she was."
+      ],
+      "synonyms": [
+        "uncomfortable",
+        "embarrassing"
+      ],
+      "collocations": [
+        "awkward silence",
+        "awkward moment",
+        "feel awkward"
+      ],
+      "narration": "Word number two: awkward. Something awkward makes you feel uncomfortable or embarrassed. Say it: AWK-werd. Just two syllables. And spell it with two w's. You know that moment when nobody talks? That's an awkward silence."
+    },
+    {
+      "word": "Generous",
+      "part_of_speech": "adjective",
+      "meaning": "Happy to give money, time or help to other people.",
+      "pronunciation": {
+        "ipa": "/ˈdʒenərəs/",
+        "respelling": "JEN-er-us",
+        "stressed_syllable": "JEN"
+      },
+      "common_mistakes": [
+        {
+          "type": "pronunciation",
+          "mistake": "GEH-neh-rous with a hard g",
+          "correction": "JEN-er-us",
+          "explanation": "The g sounds like j, as in 'gentle'."
+        },
+        {
+          "type": "usage",
+          "mistake": "He is generous to give me money.",
+          "correction": "It was generous of him to give me money.",
+          "explanation": "Use 'generous of someone to do something'."
+        }
+      ],
+      "examples": [
+        "My grandma is very generous.",
+        "Thank you for the generous gift.",
+        "It was generous of you to drive me all the way to the airport."
+      ],
+      "synonyms": [
+        "giving",
+        "kind",
+        "big-hearted"
+      ],
+      "collocations": [
+        "generous gift",
+        "generous offer",
+        "generous of you"
+      ],
+      "narration": "Word number three: generous. A generous person is happy to give money, time or help. Say it: JEN-er-us. The g sounds like j. And here's a useful phrase: It was so generous of you!"
+    },
+    {
+      "word": "Whisper",
+      "part_of_speech": "verb",
+      "meaning": "To speak very quietly, using your breath instead of your voice.",
+      "pronunciation": {
+        "ipa": "/ˈwɪspər/",
+        "respelling": "WIS-per",
+        "stressed_syllable": "WIS"
+      },
+      "common_mistakes": [
+        {
+          "type": "pronunciation",
+          "mistake": "hwee-SPER",
+          "correction": "WIS-per",
+          "explanation": "The h is silent, and the stress is on the first syllable."
+        },
+        {
+          "type": "grammar",
+          "mistake": "She whispered me the answer.",
+          "correction": "She whispered the answer to me.",
+          "explanation": "Use 'whisper something to someone'."
+        }
+      ],
+      "examples": [
+        "Please whisper in the library.",
+        "She whispered the answer to her friend.",
+        "He leaned closer and whispered so he wouldn't wake the baby."
+      ],
+      "synonyms": [
+        "murmur",
+        "speak softly"
+      ],
+      "collocations": [
+        "whisper something to someone",
+        "whisper softly",
+        "in a whisper"
+      ],
+      "narration": "Word number four: whisper. To whisper means to speak very, very quietly. Say it softly: WIS-per. The h is silent. And remember: you whisper something to someone."
+    },
+    {
+      "word": "Stubborn",
+      "part_of_speech": "adjective",
+      "meaning": "Refusing to change your mind, even when you should.",
+      "pronunciation": {
+        "ipa": "/ˈstʌbərn/",
+        "respelling": "STUB-ern",
+        "stressed_syllable": "STUB"
+      },
+      "common_mistakes": [
+        {
+          "type": "pronunciation",
+          "mistake": "stu-BORN",
+          "correction": "STUB-ern",
+          "explanation": "The stress is on the first syllable, and 'born' sounds like 'ern'."
+        },
+        {
+          "type": "usage",
+          "mistake": "He is stubborn, so he never gives up his dream.",
+          "correction": "He is determined, so he never gives up his dream.",
+          "explanation": "Stubborn is usually negative. For a good quality, use 'determined'."
+        }
+      ],
+      "examples": [
+        "My cat is very stubborn.",
+        "He was too stubborn to ask for directions.",
+        "She stubbornly refused to admit that she had made a mistake."
+      ],
+      "synonyms": [
+        "obstinate",
+        "inflexible",
+        "pig-headed"
+      ],
+      "collocations": [
+        "stubborn as a mule",
+        "stubborn child",
+        "stubbornly refuse"
+      ],
+      "narration": "Word number five: stubborn. A stubborn person won't change their mind. Say it: STUB-ern. Stress the first part. Careful: stubborn is usually negative. If it's a good thing, say determined."
+    }
+  ],
+  "story": {
+    "title": "The Parrot Who Wouldn't Stop Talking",
+    "script": "Mina had just moved into a tiny apartment above a bakery. After carrying forty boxes up five flights of stairs, she was completely exhausted. She fell onto the sofa and closed her eyes. That was when a voice behind her said, \"Nice shoes.\"\n\nMina jumped. On top of the fridge sat a large green parrot wearing a tiny red bow tie. \"Who are you?\" she asked. The parrot tilted its head. \"Captain,\" it said. \"I live here. You're new.\"\n\nThe next morning, her neighbor, Mr. Park, knocked on the door. He was a tall man with round glasses and a very generous smile. He was also holding a plate of warm bread. \"Welcome!\" he said. \"I see you've met Captain. He belonged to the last tenant. She moved to Spain, but Captain refused to go. He is very stubborn.\"\n\n\"How stubborn?\" Mina asked.\n\n\"Last year we tried to put him in a travel cage. He held onto the curtain rail for six hours.\"\n\nSo Mina and Captain became roommates. It was a little awkward at first. Every time Mina sang in the shower, Captain sang along, louder and worse. Every time she called her mother, Captain shouted \"Pizza!\" in the background. Her mother started to worry that Mina only ate pizza.\n\nThen came the big day. Mina had an online job interview with a serious company. She put on her best jacket, sat in front of her laptop, and looked at Captain. \"Please,\" she whispered, \"be quiet for thirty minutes. Just thirty minutes. I'll give you three grapes.\"\n\nCaptain looked at the grapes. Captain looked at Mina. Captain said nothing, which was very suspicious.\n\nThe interview started well. The manager, a serious woman named Ms. Grant, asked difficult questions, and Mina answered every one. Then Ms. Grant said, \"Finally, can you tell us one of your weaknesses?\"\n\nBefore Mina could open her mouth, a voice behind her shouted, \"She sings in the shower!\"\n\nThere was a long, awkward silence. Mina's face turned red. She wanted to disappear under the desk.\n\nThen Ms. Grant started laughing. She laughed so hard that she had to take off her glasses. \"Is that a parrot?\" she asked. \"I have one too. His name is Admiral, and he is the most stubborn bird in the world.\"\n\nMina got the job. That evening she was exhausted again, but happy. She gave Captain five grapes instead of three, because she was feeling generous.\n\nCaptain ate them slowly. Then he leaned close and whispered, \"Nice shoes.\"",
+    "word_count": 418,
+    "estimated_duration_seconds": 179,
+    "characters": [
+      {
+        "name": "Mina",
+        "description": "a Korean woman in her late twenties with a short black bob haircut and a mustard-yellow cardigan"
+      },
+      {
+        "name": "Captain",
+        "description": "a large bright-green parrot with a tiny red bow tie"
+      },
+      {
+        "name": "Mr. Park",
+        "description": "a tall elderly Korean man with round glasses and a gray knitted vest"
+      },
+      {
+        "name": "Ms. Grant",
+        "description": "a stern middle-aged woman with silver hair in a tight bun and a navy blazer"
+      }
+    ],
+    "word_usage": [
+      {
+        "word": "Exhausted",
+        "sentence": "After carrying forty boxes up five flights of stairs, she was completely exhausted."
+      },
+      {
+        "word": "Awkward",
+        "sentence": "There was a long, awkward silence."
+      },
+      {
+        "word": "Generous",
+        "sentence": "He was a tall man with round glasses and a very generous smile."
+      },
+      {
+        "word": "Whisper",
+        "sentence": "\"Please,\" she whispered, \"be quiet for thirty minutes."
+      },
+      {
+        "word": "Stubborn",
+        "sentence": "He is very stubborn.\""
+      }
+    ]
+  },
+  "structure": [
+    {
+      "section": "hook",
+      "start_time": "0:00",
+      "end_time": "0:20"
+    },
+    {
+      "section": "intro",
+      "start_time": "0:20",
+      "end_time": "0:40"
+    },
+    {
+      "section": "vocabulary",
+      "start_time": "0:40",
+      "end_time": "4:25"
+    },
+    {
+      "section": "story",
+      "start_time": "4:25",
+      "end_time": "7:25"
+    },
+    {
+      "section": "recap_quiz",
+      "start_time": "7:25",
+      "end_time": "7:50"
+    },
+    {
+      "section": "outro",
+      "start_time": "7:50",
+      "end_time": "8:00"
+    }
+  ],
+  "scenes": [
+    {
+      "scene_id": 1,
+      "section": "hook",
+      "start_time": "0:00",
+      "duration_seconds": 12,
+      "narration": "Imagine the most important job interview of your life. Now imagine a parrot ruining it. Or does it?",
+      "on_screen_text": "One parrot. One job interview.",
+      "visual_prompt": "Captain, a large bright-green parrot with a tiny red bow tie perched on the back of an office chair behind Mina, a Korean woman in her late twenties with a short black bob haircut and a mustard-yellow cardigan, who stares at a laptop in shock; medium close-up, eye-level, warm desk lamp light, comedic tension, teal and orange palette, warm 3D animated feature film style, soft rounded shapes, no text in the image",
+      "target_words": []
+    },
+    {
+      "scene_id": 2,
+      "section": "hook",
+      "start_time": "0:12",
+      "duration_seconds": 8,
+      "narration": "Do you know these 5 words? Let's find out!",
+      "on_screen_text": "Do you know these 5 words?",
+      "visual_prompt": "Captain, a large bright-green parrot with a tiny red bow tie leaning toward the camera with a curious tilted head, cozy apartment blurred behind; extreme close-up, low angle, bright morning light, playful mood, green and cream palette, warm 3D animated feature film style, soft rounded shapes, no text in the image",
+      "target_words": []
+    },
+    {
+      "scene_id": 3,
+      "section": "intro",
+      "start_time": "0:20",
+      "duration_seconds": 20,
+      "narration": "Welcome to Day 1! Today's five words are: exhausted, awkward, generous, whisper, and stubborn. Learn them now, and then hear all of them in a funny story.",
+      "on_screen_text": "Day 1: Exhausted · Awkward · Generous · Whisper · Stubborn",
+      "visual_prompt": "Cozy small apartment above a bakery with five empty floating paper cards arranged in an arc above a wooden table, Captain, a large bright-green parrot with a tiny red bow tie standing on the table; wide shot, slightly high angle, soft golden afternoon light, welcoming mood, warm pastel palette, warm 3D animated feature film style, soft rounded shapes, no text in the image",
+      "target_words": [
+        "Exhausted",
+        "Awkward",
+        "Generous",
+        "Whisper",
+        "Stubborn"
+      ]
+    },
+    {
+      "scene_id": 4,
+      "section": "vocabulary",
+      "start_time": "0:40",
+      "duration_seconds": 22,
+      "narration": "Word number one: exhausted. Exhausted means extremely tired, with no energy left. Say it with me: ig-ZAW-stid. The h is silent!",
+      "on_screen_text": "Exhausted /ɪɡˈzɔːstɪd/ ig-ZAW-stid = extremely tired",
+      "visual_prompt": "Mina, a Korean woman in her late twenties with a short black bob haircut and a mustard-yellow cardigan lying face-down on a sofa surrounded by cardboard moving boxes, one arm hanging to the floor; wide shot, eye-level, dim evening light through a window, tired funny mood, muted blue and beige palette, warm 3D animated feature film style, soft rounded shapes, no text in the image",
+      "target_words": [
+        "Exhausted"
+      ]
+    },
+    {
+      "scene_id": 5,
+      "section": "vocabulary",
+      "start_time": "1:02",
+      "duration_seconds": 23,
+      "narration": "Don't say very exhausted. Say completely exhausted. For example: After the long flight, we were too exhausted to unpack.",
+      "on_screen_text": "✗ very exhausted  ✓ completely exhausted",
+      "visual_prompt": "Two travelers sitting on unopened suitcases in a hotel room, eyes half closed, jackets still on; medium shot, eye-level, soft lamp light, sleepy mood, navy and warm yellow palette, warm 3D animated feature film style, soft rounded shapes, no text in the image",
+      "target_words": [
+        "Exhausted"
+      ]
+    },
+    {
+      "scene_id": 6,
+      "section": "vocabulary",
+      "start_time": "1:25",
+      "duration_seconds": 22,
+      "narration": "Word number two: awkward. Something awkward makes you feel uncomfortable or embarrassed. Say it: AWK-werd. Two syllables, and two w's.",
+      "on_screen_text": "Awkward /ˈɔːkwərd/ AWK-werd = uncomfortable",
+      "visual_prompt": "Two strangers standing in a small elevator avoiding eye contact, one staring at the ceiling and one at the floor; medium shot, slightly low angle, flat fluorescent light, uncomfortable comedic mood, pale green and gray palette, warm 3D animated feature film style, soft rounded shapes, no text in the image",
+      "target_words": [
+        "Awkward"
+      ]
+    },
+    {
+      "scene_id": 7,
+      "section": "vocabulary",
+      "start_time": "1:47",
+      "duration_seconds": 23,
+      "narration": "You know that moment when nobody talks? That's an awkward silence. Another example: I felt awkward because I didn't know anyone at the party.",
+      "on_screen_text": "awkward silence · awkward moment · feel awkward",
+      "visual_prompt": "A young man holding a drink alone at the edge of a crowded living-room party, smiling stiffly; wide shot, eye-level, colorful party lights, socially uncomfortable mood, purple and pink palette, warm 3D animated feature film style, soft rounded shapes, no text in the image",
+      "target_words": [
+        "Awkward"
+      ]
+    },
+    {
+      "scene_id": 8,
+      "section": "vocabulary",
+      "start_time": "2:10",
+      "duration_seconds": 22,
+      "narration": "Word number three: generous. A generous person is happy to give money, time or help. Say it: JEN-er-us. The g sounds like j.",
+      "on_screen_text": "Generous /ˈdʒenərəs/ JEN-er-us = happy to give",
+      "visual_prompt": "A smiling grandmother handing a large wrapped gift box to a delighted child in a bright kitchen; medium shot, eye-level, warm sunlight, heartwarming mood, red and gold palette, warm 3D animated feature film style, soft rounded shapes, no text in the image",
+      "target_words": [
+        "Generous"
+      ]
+    },
+    {
+      "scene_id": 9,
+      "section": "vocabulary",
+      "start_time": "2:32",
+      "duration_seconds": 23,
+      "narration": "Here's a useful phrase: it was generous of you. For example: It was generous of you to drive me all the way to the airport.",
+      "on_screen_text": "It was generous of you to ...",
+      "visual_prompt": "A friend unloading a suitcase from a small car trunk at an airport drop-off while another friend hugs them gratefully; medium-wide shot, eye-level, clear morning light, grateful mood, sky blue and white palette, warm 3D animated feature film style, soft rounded shapes, no text in the image",
+      "target_words": [
+        "Generous"
+      ]
+    },
+    {
+      "scene_id": 10,
+      "section": "vocabulary",
+      "start_time": "2:55",
+      "duration_seconds": 22,
+      "narration": "Word number four: whisper. To whisper means to speak very, very quietly. Say it softly: WIS-per. The h is silent.",
+      "on_screen_text": "Whisper /ˈwɪspər/ WIS-per = speak very quietly",
+      "visual_prompt": "A girl cupping her hand next to her friend's ear inside a quiet library between tall bookshelves; close-up, eye-level, soft window light, secretive mood, warm brown and green palette, warm 3D animated feature film style, soft rounded shapes, no text in the image",
+      "target_words": [
+        "Whisper"
+      ]
+    },
+    {
+      "scene_id": 11,
+      "section": "vocabulary",
+      "start_time": "3:17",
+      "duration_seconds": 23,
+      "narration": "Remember: you whisper something to someone. For example: He leaned closer and whispered so he wouldn't wake the baby.",
+      "on_screen_text": "whisper something to someone",
+      "visual_prompt": "A father leaning over a crib and speaking softly to his partner in a dark nursery; medium shot, slightly high angle, gentle moonlight and a small night lamp, tender mood, deep blue and soft amber palette, warm 3D animated feature film style, soft rounded shapes, no text in the image",
+      "target_words": [
+        "Whisper"
+      ]
+    },
+    {
+      "scene_id": 12,
+      "section": "vocabulary",
+      "start_time": "3:40",
+      "duration_seconds": 22,
+      "narration": "Word number five: stubborn. A stubborn person won't change their mind. Say it: STUB-ern. Stress the first part.",
+      "on_screen_text": "Stubborn /ˈstʌbərn/ STUB-ern = won't change their mind",
+      "visual_prompt": "A small gray donkey planting its feet and refusing to move while a farmer pulls on its rope; wide shot, low angle, bright midday sun, funny mood, earthy brown and green palette, warm 3D animated feature film style, soft rounded shapes, no text in the image",
+      "target_words": [
+        "Stubborn"
+      ]
+    },
+    {
+      "scene_id": 13,
+      "section": "vocabulary",
+      "start_time": "4:02",
+      "duration_seconds": 23,
+      "narration": "Careful: stubborn is usually negative. For example: He was too stubborn to ask for directions. If it's a good thing, say determined.",
+      "on_screen_text": "stubborn (negative)  vs  determined (positive)",
+      "visual_prompt": "A man in a car holding a huge unfolded paper map upside down while his passenger points at a gas station; medium shot through the windshield, eye-level, afternoon sun, comedic mood, orange and teal palette, warm 3D animated feature film style, soft rounded shapes, no text in the image",
+      "target_words": [
+        "Stubborn"
+      ]
+    },
+    {
+      "scene_id": 14,
+      "section": "story",
+      "start_time": "4:25",
+      "duration_seconds": 30,
+      "narration": "Mina had just moved into a tiny apartment above a bakery. After carrying forty boxes up five flights of stairs, she was completely exhausted. She fell onto the sofa and closed her eyes. That was when a voice behind her said, Nice shoes. Mina jumped. On top of the fridge sat a large green parrot wearing a tiny red bow tie.",
+      "on_screen_text": "Chapter 1: The new roommate",
+      "visual_prompt": "Mina, a Korean woman in her late twenties with a short black bob haircut and a mustard-yellow cardigan sitting up in shock on a sofa among moving boxes, staring at Captain, a large bright-green parrot with a tiny red bow tie on top of a white fridge; wide shot, eye-level, warm evening lamp light, surprised comedic mood, warm beige and green palette, warm 3D animated feature film style, soft rounded shapes, no text in the image",
+      "target_words": [
+        "Exhausted"
+      ]
+    },
+    {
+      "scene_id": 15,
+      "section": "story",
+      "start_time": "4:55",
+      "duration_seconds": 30,
+      "narration": "Who are you? she asked. Captain, it said. I live here. You're new. The next morning, her neighbor, Mr. Park, knocked on the door. He had a very generous smile and a plate of warm bread. Captain refused to leave, he said. He is very stubborn.",
+      "on_screen_text": "Mr. Park: \"He is very stubborn.\"",
+      "visual_prompt": "Mr. Park, a tall elderly Korean man with round glasses and a gray knitted vest standing in a doorway holding a plate of warm bread and smiling at Mina, a Korean woman in her late twenties with a short black bob haircut and a mustard-yellow cardigan, Captain, a large bright-green parrot with a tiny red bow tie watching from her shoulder; medium shot, eye-level, soft morning light, friendly mood, cream and warm brown palette, warm 3D animated feature film style, soft rounded shapes, no text in the image",
+      "target_words": [
+        "Generous",
+        "Stubborn"
+      ]
+    },
+    {
+      "scene_id": 16,
+      "section": "story",
+      "start_time": "5:25",
+      "duration_seconds": 30,
+      "narration": "Last year we tried to put him in a travel cage. He held onto the curtain rail for six hours. So Mina and Captain became roommates. It was a little awkward at first. Captain sang along in the shower, louder and worse, and shouted Pizza when she called her mother.",
+      "on_screen_text": "Roommates... awkward!",
+      "visual_prompt": "Captain, a large bright-green parrot with a tiny red bow tie singing with an open beak on a shower curtain rod while Mina, a Korean woman in her late twenties with a short black bob haircut and a mustard-yellow cardigan in a shower cap covers her ears in a small bathroom; medium shot, slightly low angle, bright bathroom light, chaotic funny mood, aqua and white palette, warm 3D animated feature film style, soft rounded shapes, no text in the image",
+      "target_words": [
+        "Awkward"
+      ]
+    },
+    {
+      "scene_id": 17,
+      "section": "story",
+      "start_time": "5:55",
+      "duration_seconds": 30,
+      "narration": "Then came the big day: an online job interview. Please, she whispered, be quiet for thirty minutes. I'll give you three grapes. Captain looked at the grapes. Captain looked at Mina. Captain said nothing, which was very suspicious.",
+      "on_screen_text": "Please... be quiet.",
+      "visual_prompt": "Mina, a Korean woman in her late twenties with a short black bob haircut and a mustard-yellow cardigan in a neat blazer whispering to Captain, a large bright-green parrot with a tiny red bow tie and holding up three green grapes in front of a laptop on a small desk; close-up two-shot, eye-level, cool daylight from a window, suspenseful funny mood, soft blue and green palette, warm 3D animated feature film style, soft rounded shapes, no text in the image",
+      "target_words": [
+        "Whisper"
+      ]
+    },
+    {
+      "scene_id": 18,
+      "section": "story",
+      "start_time": "6:25",
+      "duration_seconds": 30,
+      "narration": "The interview started well. Then Ms. Grant asked about her weaknesses. A voice behind her shouted, She sings in the shower! There was a long, awkward silence. Mina's face turned red. Then Ms. Grant started laughing. I have a parrot too, she said. He is the most stubborn bird in the world.",
+      "on_screen_text": "\"She sings in the shower!\"",
+      "visual_prompt": "Laptop screen view of Ms. Grant, a stern middle-aged woman with silver hair in a tight bun and a navy blazer laughing hard with her glasses in her hand, while in the foreground Mina, a Korean woman in her late twenties with a short black bob haircut and a mustard-yellow cardigan blushes bright red and Captain, a large bright-green parrot with a tiny red bow tie flaps proudly behind her; over-the-shoulder shot, eye-level, warm office light, hilarious mood, red and navy palette, warm 3D animated feature film style, soft rounded shapes, no text in the image",
+      "target_words": [
+        "Awkward",
+        "Stubborn"
+      ]
+    },
+    {
+      "scene_id": 19,
+      "section": "story",
+      "start_time": "6:55",
+      "duration_seconds": 30,
+      "narration": "Mina got the job. That evening she was exhausted again, but happy. She gave Captain five grapes instead of three, because she was feeling generous. Captain ate them slowly. Then he leaned close and whispered, Nice shoes.",
+      "on_screen_text": "Mina got the job!",
+      "visual_prompt": "Mina, a Korean woman in her late twenties with a short black bob haircut and a mustard-yellow cardigan relaxing on the sofa in the evening, feeding grapes to Captain, a large bright-green parrot with a tiny red bow tie who leans toward her ear; medium close-up, eye-level, warm golden sunset light through the window, happy cozy mood, orange and green palette, warm 3D animated feature film style, soft rounded shapes, no text in the image",
+      "target_words": [
+        "Exhausted",
+        "Generous",
+        "Whisper"
+      ]
+    },
+    {
+      "scene_id": 20,
+      "section": "recap_quiz",
+      "start_time": "7:25",
+      "duration_seconds": 25,
+      "narration": "Quiz time! After a marathon, you are completely... exhausted! A long silence is... awkward! Paying for dinner is... generous! In a library, you... whisper! And a person who never changes their mind is... stubborn!",
+      "on_screen_text": "Quiz: fill in the blank!",
+      "visual_prompt": "Captain, a large bright-green parrot with a tiny red bow tie wearing a tiny graduation cap and standing on a stack of books next to a classroom chalkboard with no writing; medium shot, eye-level, bright cheerful light, playful quiz mood, chalk green and yellow palette, warm 3D animated feature film style, soft rounded shapes, no text in the image",
+      "target_words": [
+        "Exhausted",
+        "Awkward",
+        "Generous",
+        "Whisper",
+        "Stubborn"
+      ]
+    },
+    {
+      "scene_id": 21,
+      "section": "outro",
+      "start_time": "7:50",
+      "duration_seconds": 10,
+      "narration": "Now it's your turn! Write your own sentence with one of today's words in the comments, and subscribe for Day 2!",
+      "on_screen_text": "Comment your sentence! Subscribe for Day 2",
+      "visual_prompt": "Mina, a Korean woman in her late twenties with a short black bob haircut and a mustard-yellow cardigan and Captain, a large bright-green parrot with a tiny red bow tie waving goodbye from the apartment window above the bakery at sunset; medium-wide shot, slightly low angle, golden sunset light, cheerful farewell mood, orange and pink palette, warm 3D animated feature film style, soft rounded shapes, no text in the image",
+      "target_words": []
+    }
+  ],
+  "recap_quiz": [
+    {
+      "question": "After running a marathon, you feel completely ___.",
+      "options": [
+        "generous",
+        "exhausted",
+        "awkward"
+      ],
+      "answer": "exhausted"
+    },
+    {
+      "question": "Nobody said anything for ten seconds. It was an ___ silence.",
+      "options": [
+        "awkward",
+        "stubborn",
+        "generous"
+      ],
+      "answer": "awkward"
+    },
+    {
+      "question": "It was very ___ of you to pay for dinner.",
+      "options": [
+        "stubborn",
+        "exhausted",
+        "generous"
+      ],
+      "answer": "generous"
+    },
+    {
+      "question": "In a library, you should ___.",
+      "options": [
+        "whisper",
+        "shout",
+        "sing"
+      ],
+      "answer": "whisper"
+    },
+    {
+      "question": "My brother never changes his mind. He is so ___!",
+      "options": [
+        "stubborn",
+        "awkward",
+        "whisper"
+      ],
+      "answer": "stubborn"
+    }
+  ],
+  "youtube_metadata": {
+    "title": "5 English Words in a Funny Parrot Story | Day 1 (B1-B2)",
+    "description": "Learn 5 useful English words: exhausted, awkward, generous, whisper and stubborn. For each word you get the meaning, pronunciation, common mistakes and example sentences. Then hear all five in a funny story about Mina and a very stubborn parrot.\n\nWrite your own sentence with one of today's words in the comments!",
+    "tags": [
+      "English vocabulary",
+      "learn English",
+      "B1 English",
+      "B2 English",
+      "English pronunciation",
+      "English story",
+      "ESL",
+      "intermediate English"
+    ],
+    "thumbnail_prompt": "Captain, a large bright-green parrot with a tiny red bow tie shouting with wings spread behind Mina, a Korean woman in her late twenties with a short black bob haircut and a mustard-yellow cardigan, who covers her face in embarrassment in front of a laptop; close-up, eye-level, bright saturated colors, high contrast, exaggerated comedic expressions, warm 3D animated feature film style, soft rounded shapes, no text in the image"
+  }
+}

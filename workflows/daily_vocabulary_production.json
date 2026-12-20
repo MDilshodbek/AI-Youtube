@@ -1,0 +1,336 @@
+{
+  "name": "Daily Vocabulary Production",
+  "nodes": [
+    {
+      "parameters": {},
+      "id": "c14c5461-2501-4222-8c5a-8a5be4124ecf",
+      "name": "Manual Trigger",
+      "type": "n8n-nodes-base.manualTrigger",
+      "typeVersion": 1,
+      "position": [
+        0,
+        300
+      ]
+    },
+    {
+      "parameters": {
+        "assignments": {
+          "assignments": [
+            {
+              "id": "c2a79619-6d54-48c7-b4b2-f76434565a1d",
+              "name": "words",
+              "value": "Exhausted, Awkward, Generous, Whisper, Stubborn",
+              "type": "string"
+            },
+            {
+              "id": "bab98dd9-3af9-4732-a4ed-fce617f96742",
+              "name": "auto_approve",
+              "value": false,
+              "type": "boolean"
+            },
+            {
+              "id": "59a68588-af26-44fb-b526-8bc4ba46d268",
+              "name": "offline_assets",
+              "value": false,
+              "type": "boolean"
+            }
+          ]
+        },
+        "options": {}
+      },
+      "id": "26dc30ac-1d2a-4f8a-8f8b-3047b105deec",
+      "name": "Input Five Words",
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 3.4,
+      "position": [
+        220,
+        300
+      ],
+      "notes": "Edit the five words here. auto_approve=true skips the human review of the lesson JSON."
+    },
+    {
+      "parameters": {
+        "command": "=cd /d C:\\AI-YouTube && .venv\\Scripts\\python.exe -m src.automation.pipeline new --words \"{{ $json.words }}\""
+      },
+      "id": "d059a684-c080-4ea0-9778-d26956ebeee0",
+      "name": "Create Episode Folder",
+      "type": "n8n-nodes-base.executeCommand",
+      "typeVersion": 1,
+      "position": [
+        440,
+        300
+      ],
+      "notes": "Creates output/episodes/episode_NNN (never reuses an existing number).",
+      "notesInFlow": true
+    },
+    {
+      "parameters": {
+        "command": "=cd /d C:\\AI-YouTube && .venv\\Scripts\\python.exe -m src.automation.pipeline content --episode {{ JSON.parse($('Create Episode Folder').item.json.stdout).episode }}"
+      },
+      "id": "b6f61357-7979-44f6-84a1-a46aebde4d3b",
+      "name": "Generate or Receive LLM Content",
+      "type": "n8n-nodes-base.executeCommand",
+      "typeVersion": 1,
+      "position": [
+        660,
+        300
+      ],
+      "notes": "Uses the Claude API if a key is set. Otherwise writes llm_prompt.txt and stops: paste it into ChatGPT/Claude, save the answer as llm_response.txt in the episode folder, then retry from this node.",
+      "notesInFlow": true
+    },
+    {
+      "parameters": {
+        "command": "=cd /d C:\\AI-YouTube && .venv\\Scripts\\python.exe -m src.automation.pipeline validate --episode {{ JSON.parse($('Create Episode Folder').item.json.stdout).episode }}{{ $('Input Five Words').item.json.auto_approve ? ' --approve' : '' }}"
+      },
+      "id": "28cfa702-048a-46e7-b9a5-5ef8d4fa5bec",
+      "name": "Validate JSON",
+      "type": "n8n-nodes-base.executeCommand",
+      "typeVersion": 1,
+      "position": [
+        880,
+        300
+      ],
+      "notes": "Stops with the list of problems if the JSON is invalid, or if it still needs human approval.",
+      "notesInFlow": true
+    },
+    {
+      "parameters": {
+        "command": "=cd /d C:\\AI-YouTube && .venv\\Scripts\\python.exe -m src.automation.pipeline assets --episode {{ JSON.parse($('Create Episode Folder').item.json.stdout).episode }} --allow-missing{{ $('Input Five Words').item.json.offline_assets ? ' --offline' : '' }}"
+      },
+      "id": "87c4042f-d75d-4b2d-a072-28bf9c29d3d6",
+      "name": "Collect Visual Assets",
+      "type": "n8n-nodes-base.executeCommand",
+      "typeVersion": 1,
+      "position": [
+        1100,
+        300
+      ],
+      "notes": "Pexels + Pixabay. Scenes without a result get a placeholder card.",
+      "notesInFlow": true
+    },
+    {
+      "parameters": {
+        "command": "=cd /d C:\\AI-YouTube && .venv\\Scripts\\python.exe -m src.automation.pipeline voice --episode {{ JSON.parse($('Create Episode Folder').item.json.stdout).episode }}"
+      },
+      "id": "cc68e11f-4389-45d1-a9d3-09a06a92dded",
+      "name": "Generate Voice",
+      "type": "n8n-nodes-base.executeCommand",
+      "typeVersion": 1,
+      "position": [
+        1320,
+        300
+      ],
+      "notes": "Piper TTS narration + timeline.",
+      "notesInFlow": true
+    },
+    {
+      "parameters": {
+        "command": "=cd /d C:\\AI-YouTube && .venv\\Scripts\\python.exe -m src.automation.pipeline subtitles --episode {{ JSON.parse($('Create Episode Folder').item.json.stdout).episode }}"
+      },
+      "id": "3eb2abd9-47f1-430d-8f6b-119f3b95e64c",
+      "name": "Generate Subtitles",
+      "type": "n8n-nodes-base.executeCommand",
+      "typeVersion": 1,
+      "position": [
+        1540,
+        300
+      ],
+      "notes": "SRT from real audio timing; checked against the audio.",
+      "notesInFlow": true
+    },
+    {
+      "parameters": {
+        "command": "=cd /d C:\\AI-YouTube && .venv\\Scripts\\python.exe -m src.automation.pipeline assemble --episode {{ JSON.parse($('Create Episode Folder').item.json.stdout).episode }}"
+      },
+      "id": "fd6e23e2-3fe4-4adc-9093-d6c082ccc3d5",
+      "name": "Assemble Video",
+      "type": "n8n-nodes-base.executeCommand",
+      "typeVersion": 1,
+      "position": [
+        1760,
+        300
+      ],
+      "notes": "FFmpeg render, about 4-6 minutes.",
+      "notesInFlow": true
+    },
+    {
+      "parameters": {
+        "command": "=cd /d C:\\AI-YouTube && .venv\\Scripts\\python.exe -m src.automation.pipeline check --episode {{ JSON.parse($('Create Episode Folder').item.json.stdout).episode }}"
+      },
+      "id": "aefee966-40b3-4323-8f73-95ba0c94ce05",
+      "name": "Check Output",
+      "type": "n8n-nodes-base.executeCommand",
+      "typeVersion": 1,
+      "position": [
+        1980,
+        300
+      ],
+      "notes": "Technical checks + qc_report.md.",
+      "notesInFlow": true
+    },
+    {
+      "parameters": {
+        "command": "=cd /d C:\\AI-YouTube && .venv\\Scripts\\python.exe -m src.automation.pipeline shorts --episode {{ JSON.parse($('Create Episode Folder').item.json.stdout).episode }}"
+      },
+      "id": "431000fb-2fe6-47d9-a60b-52c742bea9b5",
+      "name": "Generate Shorts",
+      "type": "n8n-nodes-base.executeCommand",
+      "typeVersion": 1,
+      "position": [
+        2200,
+        300
+      ],
+      "notes": "5 word Shorts + Day 3 and Day 7 Shorts.",
+      "notesInFlow": true
+    },
+    {
+      "parameters": {
+        "command": "=cd /d C:\\AI-YouTube && .venv\\Scripts\\python.exe -m src.automation.pipeline notify --episode {{ JSON.parse($('Create Episode Folder').item.json.stdout).episode }}"
+      },
+      "id": "076a1fbd-2ffb-43c4-ad91-0421b75ac01a",
+      "name": "Notify User",
+      "type": "n8n-nodes-base.executeCommand",
+      "typeVersion": 1,
+      "position": [
+        2420,
+        300
+      ],
+      "notes": "Writes logs/notifications.log. Swap for an Email/Telegram node if you like.",
+      "notesInFlow": true
+    }
+  ],
+  "connections": {
+    "Manual Trigger": {
+      "main": [
+        [
+          {
+            "node": "Input Five Words",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Input Five Words": {
+      "main": [
+        [
+          {
+            "node": "Create Episode Folder",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Create Episode Folder": {
+      "main": [
+        [
+          {
+            "node": "Generate or Receive LLM Content",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Generate or Receive LLM Content": {
+      "main": [
+        [
+          {
+            "node": "Validate JSON",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Validate JSON": {
+      "main": [
+        [
+          {
+            "node": "Collect Visual Assets",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Collect Visual Assets": {
+      "main": [
+        [
+          {
+            "node": "Generate Voice",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Generate Voice": {
+      "main": [
+        [
+          {
+            "node": "Generate Subtitles",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Generate Subtitles": {
+      "main": [
+        [
+          {
+            "node": "Assemble Video",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Assemble Video": {
+      "main": [
+        [
+          {
+            "node": "Check Output",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Check Output": {
+      "main": [
+        [
+          {
+            "node": "Generate Shorts",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Generate Shorts": {
+      "main": [
+        [
+          {
+            "node": "Notify User",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "active": false,
+  "settings": {
+    "executionOrder": "v1",
+    "saveManualExecutions": true,
+    "saveDataErrorExecution": "all"
+  },
+  "pinData": {},
+  "meta": {
+    "templateCredsSetupCompleted": true
+  },
+  "tags": []
+}

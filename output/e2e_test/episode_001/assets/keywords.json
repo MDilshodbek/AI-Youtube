@@ -1,0 +1,385 @@
+{
+  "episode": 1,
+  "source": "heuristic",
+  "created_at": "2026-12-20T13:52:52+00:00",
+  "scenes": [
+    {
+      "scene_id": 1,
+      "media_type": "video",
+      "primary_query": "parrot perched back office",
+      "fallback_queries": [
+        "parrot chair woman",
+        "perched back"
+      ],
+      "must_have": [
+        "parrot"
+      ],
+      "avoid": [
+        "text",
+        "logo"
+      ],
+      "mood": "warm",
+      "orientation": "landscape"
+    },
+    {
+      "scene_id": 2,
+      "media_type": "video",
+      "primary_query": "parrot leaning toward camera",
+      "fallback_queries": [
+        "parrot curious tilted",
+        "leaning toward"
+      ],
+      "must_have": [
+        "parrot"
+      ],
+      "avoid": [
+        "text",
+        "logo"
+      ],
+      "mood": "warm",
+      "orientation": "landscape"
+    },
+    {
+      "scene_id": 3,
+      "media_type": "video",
+      "primary_query": "parrot cozy apartment bakery",
+      "fallback_queries": [
+        "parrot five empty",
+        "cozy apartment"
+      ],
+      "must_have": [
+        "parrot"
+      ],
+      "avoid": [
+        "text",
+        "logo"
+      ],
+      "mood": "warm",
+      "orientation": "landscape"
+    },
+    {
+      "scene_id": 4,
+      "media_type": "image",
+      "primary_query": "woman lying face-down sofa",
+      "fallback_queries": [
+        "woman surrounded cardboard",
+        "lying face-down"
+      ],
+      "must_have": [
+        "woman"
+      ],
+      "avoid": [
+        "text",
+        "logo"
+      ],
+      "mood": "warm",
+      "orientation": "landscape"
+    },
+    {
+      "scene_id": 5,
+      "media_type": "image",
+      "primary_query": "travelers sitting unopened suitcases",
+      "fallback_queries": [
+        "travelers hotel room",
+        "sitting unopened"
+      ],
+      "must_have": [
+        "travelers"
+      ],
+      "avoid": [
+        "text",
+        "logo"
+      ],
+      "mood": "warm",
+      "orientation": "landscape"
+    },
+    {
+      "scene_id": 6,
+      "media_type": "image",
+      "primary_query": "strangers standing elevator avoiding",
+      "fallback_queries": [
+        "strangers contact staring",
+        "standing elevator"
+      ],
+      "must_have": [
+        "strangers"
+      ],
+      "avoid": [
+        "text",
+        "logo"
+      ],
+      "mood": "warm",
+      "orientation": "landscape"
+    },
+    {
+      "scene_id": 7,
+      "media_type": "image",
+      "primary_query": "man holding drink alone",
+      "fallback_queries": [
+        "man edge crowded",
+        "holding drink"
+      ],
+      "must_have": [
+        "man"
+      ],
+      "avoid": [
+        "text",
+        "logo"
+      ],
+      "mood": "warm",
+      "orientation": "landscape"
+    },
+    {
+      "scene_id": 8,
+      "media_type": "image",
+      "primary_query": "grandmother smiling handing wrapped",
+      "fallback_queries": [
+        "grandmother gift box",
+        "smiling handing"
+      ],
+      "must_have": [
+        "grandmother"
+      ],
+      "avoid": [
+        "text",
+        "logo"
+      ],
+      "mood": "warm",
+      "orientation": "landscape"
+    },
+    {
+      "scene_id": 9,
+      "media_type": "image",
+      "primary_query": "friend unloading suitcase car",
+      "fallback_queries": [
+        "friend trunk airport",
+        "unloading suitcase"
+      ],
+      "must_have": [
+        "friend"
+      ],
+      "avoid": [
+        "text",
+        "logo"
+      ],
+      "mood": "warm",
+      "orientation": "landscape"
+    },
+    {
+      "scene_id": 10,
+      "media_type": "image",
+      "primary_query": "girl cupping hand friend",
+      "fallback_queries": [
+        "girl ear inside",
+        "cupping hand"
+      ],
+      "must_have": [
+        "girl"
+      ],
+      "avoid": [
+        "text",
+        "logo"
+      ],
+      "mood": "warm",
+      "orientation": "landscape"
+    },
+    {
+      "scene_id": 11,
+      "media_type": "image",
+      "primary_query": "father leaning crib speaking",
+      "fallback_queries": [
+        "father softly partner",
+        "leaning crib"
+      ],
+      "must_have": [
+        "father"
+      ],
+      "avoid": [
+        "text",
+        "logo"
+      ],
+      "mood": "warm",
+      "orientation": "landscape"
+    },
+    {
+      "scene_id": 12,
+      "media_type": "image",
+      "primary_query": "donkey planting feet refusing",
+      "fallback_queries": [
+        "donkey move farmer",
+        "planting feet"
+      ],
+      "must_have": [
+        "donkey"
+      ],
+      "avoid": [
+        "text",
+        "logo"
+      ],
+      "mood": "warm",
+      "orientation": "landscape"
+    },
+    {
+      "scene_id": 13,
+      "media_type": "image",
+      "primary_query": "man car holding huge",
+      "fallback_queries": [
+        "man unfolded paper",
+        "car holding"
+      ],
+      "must_have": [
+        "man"
+      ],
+      "avoid": [
+        "text",
+        "logo"
+      ],
+      "mood": "warm",
+      "orientation": "landscape"
+    },
+    {
+      "scene_id": 14,
+      "media_type": "video",
+      "primary_query": "woman sitting shock sofa",
+      "fallback_queries": [
+        "woman among moving",
+        "sitting shock"
+      ],
+      "must_have": [
+        "woman"
+      ],
+      "avoid": [
+        "text",
+        "logo"
+      ],
+      "mood": "warm",
+      "orientation": "landscape"
+    },
+    {
+      "scene_id": 15,
+      "media_type": "video",
+      "primary_query": "man standing doorway holding",
+      "fallback_queries": [
+        "man plate bread",
+        "standing doorway"
+      ],
+      "must_have": [
+        "man"
+      ],
+      "avoid": [
+        "text",
+        "logo"
+      ],
+      "mood": "warm",
+      "orientation": "landscape"
+    },
+    {
+      "scene_id": 16,
+      "media_type": "video",
+      "primary_query": "parrot singing open beak",
+      "fallback_queries": [
+        "parrot shower curtain",
+        "singing open"
+      ],
+      "must_have": [
+        "parrot"
+      ],
+      "avoid": [
+        "text",
+        "logo"
+      ],
+      "mood": "warm",
+      "orientation": "landscape"
+    },
+    {
+      "scene_id": 17,
+      "media_type": "video",
+      "primary_query": "woman blazer whispering parrot",
+      "fallback_queries": [
+        "woman holding grapes",
+        "blazer whispering"
+      ],
+      "must_have": [
+        "woman"
+      ],
+      "avoid": [
+        "text",
+        "logo"
+      ],
+      "mood": "warm",
+      "orientation": "landscape"
+    },
+    {
+      "scene_id": 18,
+      "media_type": "video",
+      "primary_query": "woman laptop screen view",
+      "fallback_queries": [
+        "woman laughing hard",
+        "laptop screen"
+      ],
+      "must_have": [
+        "woman"
+      ],
+      "avoid": [
+        "text",
+        "logo"
+      ],
+      "mood": "warm",
+      "orientation": "landscape"
+    },
+    {
+      "scene_id": 19,
+      "media_type": "video",
+      "primary_query": "woman relaxing sofa feeding",
+      "fallback_queries": [
+        "woman grapes parrot",
+        "relaxing sofa"
+      ],
+      "must_have": [
+        "woman"
+      ],
+      "avoid": [
+        "text",
+        "logo"
+      ],
+      "mood": "warm",
+      "orientation": "landscape"
+    },
+    {
+      "scene_id": 20,
+      "media_type": "video",
+      "primary_query": "parrot wearing graduation cap",
+      "fallback_queries": [
+        "parrot standing stack",
+        "wearing graduation"
+      ],
+      "must_have": [
+        "parrot"
+      ],
+      "avoid": [
+        "text",
+        "logo"
+      ],
+      "mood": "warm",
+      "orientation": "landscape"
+    },
+    {
+      "scene_id": 21,
+      "media_type": "video",
+      "primary_query": "woman parrot waving goodbye",
+      "fallback_queries": [
+        "woman apartment window",
+        "parrot waving"
+      ],
+      "must_have": [
+        "woman"
+      ],
+      "avoid": [
+        "text",
+        "logo"
+      ],
+      "mood": "warm",
+      "orientation": "landscape"
+    }
+  ]
+}

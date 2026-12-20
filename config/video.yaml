@@ -1,0 +1,72 @@
+# Video assembly settings (Phase 6, src/video/). Safe to edit.
+
+output:
+  width: 1920
+  height: 1080
+  fps: 30
+  video_codec: libx264
+  preset: medium        # slower = smaller file, same quality
+  crf: 20               # lower = better quality, bigger file
+  pixel_format: yuv420p
+  audio_codec: aac
+  audio_bitrate: 192k
+  audio_sample_rate: 48000
+  target_seconds: 480
+  duration_tolerance: 0.10    # ±10 % of the target counts as "close"
+
+clips:                  # intermediate per-scene clips (video/clips/)
+  preset: veryfast
+  crf: 18
+
+transitions:
+  seconds: 0.5
+  default: fade
+  section_change: smoothleft  # used when the section changes (e.g. vocabulary -> story)
+
+ken_burns:              # still images get a slow zoom or pan
+  zoom: 0.12            # 12 % zoom over the scene
+  modes: [zoom_in, pan_right, zoom_out, pan_left]
+
+on_screen_text:         # scene.on_screen_text, shown at the top
+  sections: [hook, intro, vocabulary, recap_quiz, outro]
+  font_file: C:/Windows/Fonts/segoeuib.ttf     # Segoe UI Bold includes IPA symbols
+  font_size: 56
+  max_chars_per_line: 48
+  top_margin: 60
+  box_opacity: 0.55
+
+placeholder:            # used when a scene has no visual asset
+  colors:
+    hook: "0x2B1B4F"
+    intro: "0x1E3A5F"
+    vocabulary: "0x14532D"
+    story: "0x4A2C17"
+    recap_quiz: "0x5B1A3A"
+    outro: "0x1E3A5F"
+  font_size: 72
+  max_chars_per_line: 30
+
+music:
+  directory: assets/music     # first audio file (alphabetical) is used; none = no music
+  volume_db: -20              # music level before ducking
+  ducking: true               # lower the music further while the narrator speaks
+  fade_out_seconds: 3
+  max_level_vs_narration_db: -10   # QC: music must be at least 10 dB below narration
+
+sound_effects:
+  directory: assets/sound-effects
+  volume_db: -8
+  events:
+    section_change: whoosh    # file name without extension, e.g. whoosh.wav
+    new_word: ding            # first scene of each vocabulary word
+
+loudness:                     # EBU R128 normalisation of the final mix
+  integrated_lufs: -14        # YouTube's playback reference
+  true_peak_db: -1.5
+  range_lu: 11
+
+thumbnail:
+  width: 1280
+  height: 720
+  scene_id: 1
+  font_file: C:/Windows/Fonts/segoeuib.ttf

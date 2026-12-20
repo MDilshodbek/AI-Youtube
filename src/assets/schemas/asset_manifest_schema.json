@@ -1,0 +1,64 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://ai-youtube.local/schemas/asset_manifest_schema.json",
+  "title": "Asset manifest",
+  "description": "Which visual asset each scene of an episode uses, with source and licence information.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["episode", "created_at", "status", "keywords_source", "scenes", "credits"],
+  "properties": {
+    "episode": { "type": "integer", "minimum": 1 },
+    "created_at": { "type": "string", "minLength": 1 },
+    "status": {
+      "description": "complete: every scene has an asset. incomplete: some scenes are missing (a placeholder card is used).",
+      "type": "string",
+      "enum": ["complete", "incomplete"]
+    },
+    "keywords_source": { "type": "string", "minLength": 1 },
+    "scenes": { "type": "array", "minItems": 1, "items": { "$ref": "#/$defs/scene" } },
+    "credits": { "type": "array", "items": { "type": "string", "minLength": 1 } }
+  },
+  "$defs": {
+    "scene": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["scene_id", "section", "duration_seconds", "requested_media_type", "queries_tried", "status", "primary", "backups"],
+      "properties": {
+        "scene_id": { "type": "integer", "minimum": 1 },
+        "section": { "type": "string" },
+        "duration_seconds": { "type": "number", "exclusiveMinimum": 0 },
+        "requested_media_type": { "type": "string", "enum": ["video", "image"] },
+        "queries_tried": { "type": "array", "items": { "type": "string" } },
+        "status": {
+          "description": "found: downloaded from a provider. manual: a file from assets/manual/. missing: nothing usable.",
+          "type": "string",
+          "enum": ["found", "manual", "missing"]
+        },
+        "primary": { "oneOf": [{ "$ref": "#/$defs/asset" }, { "type": "null" }] },
+        "backups": { "type": "array", "maxItems": 5, "items": { "$ref": "#/$defs/asset" } },
+        "note": { "type": "string" }
+      }
+    },
+    "asset": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["file", "media_type", "provider", "asset_id", "page_url", "width", "height", "duration", "author", "author_url", "licence", "score", "verified"],
+      "properties": {
+        "file": { "description": "Path relative to the episode folder.", "type": "string", "minLength": 1 },
+        "media_type": { "type": "string", "enum": ["video", "image"] },
+        "provider": { "type": "string", "enum": ["pexels", "pixabay", "manual"] },
+        "asset_id": { "type": "string" },
+        "page_url": { "type": "string" },
+        "width": { "type": "integer", "minimum": 1 },
+        "height": { "type": "integer", "minimum": 1 },
+        "duration": { "type": ["number", "null"] },
+        "author": { "type": "string" },
+        "author_url": { "type": "string" },
+        "licence": { "type": "string" },
+        "query": { "type": "string" },
+        "score": { "type": ["number", "null"] },
+        "verified": { "type": "boolean" }
+      }
+    }
+  }
+}

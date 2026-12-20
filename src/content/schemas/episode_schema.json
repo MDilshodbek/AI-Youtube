@@ -7,6 +7,7 @@
   "additionalProperties": false,
   "required": [
     "schema_version",
+    "status",
     "episode",
     "title",
     "level",
@@ -20,43 +21,82 @@
     "youtube_metadata"
   ],
   "properties": {
-    "schema_version": { "type": "string", "const": "1.0" },
-    "episode": { "type": "integer", "minimum": 1 },
-    "title": { "$ref": "#/$defs/text", "maxLength": 100 },
-    "level": { "$ref": "#/$defs/text", "maxLength": 20 },
-    "created_at": { "type": "string", "format": "date-time", "minLength": 1 },
+    "schema_version": {
+      "type": "string",
+      "const": "1.0"
+    },
+    "status": {
+      "description": "Production state: draft (generated), approved (reviewed by a person), assets_ready (visual assets collected).",
+      "type": "string",
+      "enum": [
+        "draft",
+        "approved",
+        "assets_ready"
+      ]
+    },
+    "episode": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "title": {
+      "$ref": "#/$defs/text",
+      "maxLength": 100
+    },
+    "level": {
+      "$ref": "#/$defs/text",
+      "maxLength": 20
+    },
+    "created_at": {
+      "type": "string",
+      "format": "date-time",
+      "minLength": 1
+    },
     "input_words": {
       "type": "array",
       "minItems": 5,
       "maxItems": 5,
-      "items": { "$ref": "#/$defs/text" }
+      "items": {
+        "$ref": "#/$defs/text"
+      }
     },
     "words": {
       "type": "array",
       "minItems": 5,
       "maxItems": 5,
-      "items": { "$ref": "#/$defs/word" }
+      "items": {
+        "$ref": "#/$defs/word"
+      }
     },
-    "story": { "$ref": "#/$defs/story" },
+    "story": {
+      "$ref": "#/$defs/story"
+    },
     "structure": {
       "type": "array",
       "minItems": 6,
       "maxItems": 6,
-      "items": { "$ref": "#/$defs/structure_section" }
+      "items": {
+        "$ref": "#/$defs/structure_section"
+      }
     },
     "scenes": {
       "type": "array",
       "minItems": 15,
       "maxItems": 40,
-      "items": { "$ref": "#/$defs/scene" }
+      "items": {
+        "$ref": "#/$defs/scene"
+      }
     },
     "recap_quiz": {
       "type": "array",
       "minItems": 3,
       "maxItems": 6,
-      "items": { "$ref": "#/$defs/quiz_question" }
+      "items": {
+        "$ref": "#/$defs/quiz_question"
+      }
     },
-    "youtube_metadata": { "$ref": "#/$defs/youtube_metadata" }
+    "youtube_metadata": {
+      "$ref": "#/$defs/youtube_metadata"
+    }
   },
   "$defs": {
     "text": {
@@ -71,7 +111,14 @@
     },
     "section": {
       "type": "string",
-      "enum": ["hook", "intro", "vocabulary", "story", "recap_quiz", "outro"]
+      "enum": [
+        "hook",
+        "intro",
+        "vocabulary",
+        "story",
+        "recap_quiz",
+        "outro"
+      ]
     },
     "word": {
       "type": "object",
@@ -88,7 +135,10 @@
         "narration"
       ],
       "properties": {
-        "word": { "$ref": "#/$defs/text", "maxLength": 40 },
+        "word": {
+          "$ref": "#/$defs/text",
+          "maxLength": 40
+        },
         "part_of_speech": {
           "type": "string",
           "enum": [
@@ -104,11 +154,18 @@
             "idiom"
           ]
         },
-        "meaning": { "$ref": "#/$defs/text", "maxLength": 120 },
+        "meaning": {
+          "$ref": "#/$defs/text",
+          "maxLength": 120
+        },
         "pronunciation": {
           "type": "object",
           "additionalProperties": false,
-          "required": ["ipa", "respelling", "stressed_syllable"],
+          "required": [
+            "ipa",
+            "respelling",
+            "stressed_syllable"
+          ],
           "properties": {
             "ipa": {
               "description": "IPA between slashes, e.g. /ɪɡˈzɔːstɪd/.",
@@ -120,7 +177,10 @@
               "$ref": "#/$defs/text",
               "maxLength": 40
             },
-            "stressed_syllable": { "$ref": "#/$defs/text", "maxLength": 15 }
+            "stressed_syllable": {
+              "$ref": "#/$defs/text",
+              "maxLength": 15
+            }
           }
         },
         "common_mistakes": {
@@ -130,15 +190,32 @@
           "items": {
             "type": "object",
             "additionalProperties": false,
-            "required": ["type", "mistake", "correction", "explanation"],
+            "required": [
+              "type",
+              "mistake",
+              "correction",
+              "explanation"
+            ],
             "properties": {
               "type": {
                 "type": "string",
-                "enum": ["pronunciation", "usage", "spelling", "grammar"]
+                "enum": [
+                  "pronunciation",
+                  "usage",
+                  "spelling",
+                  "grammar"
+                ]
               },
-              "mistake": { "$ref": "#/$defs/text" },
-              "correction": { "$ref": "#/$defs/text" },
-              "explanation": { "$ref": "#/$defs/text", "maxLength": 250 }
+              "mistake": {
+                "$ref": "#/$defs/text"
+              },
+              "correction": {
+                "$ref": "#/$defs/text"
+              },
+              "explanation": {
+                "$ref": "#/$defs/text",
+                "maxLength": 250
+              }
             }
           }
         },
@@ -147,23 +224,32 @@
           "type": "array",
           "minItems": 3,
           "maxItems": 3,
-          "items": { "$ref": "#/$defs/text", "maxLength": 200 }
+          "items": {
+            "$ref": "#/$defs/text",
+            "maxLength": 200
+          }
         },
         "synonyms": {
           "type": "array",
           "minItems": 2,
           "maxItems": 3,
           "uniqueItems": true,
-          "items": { "$ref": "#/$defs/text" }
+          "items": {
+            "$ref": "#/$defs/text"
+          }
         },
         "collocations": {
           "type": "array",
           "minItems": 2,
           "maxItems": 3,
           "uniqueItems": true,
-          "items": { "$ref": "#/$defs/text" }
+          "items": {
+            "$ref": "#/$defs/text"
+          }
         },
-        "narration": { "$ref": "#/$defs/text" }
+        "narration": {
+          "$ref": "#/$defs/text"
+        }
       }
     },
     "story": {
@@ -178,10 +264,21 @@
         "word_usage"
       ],
       "properties": {
-        "title": { "$ref": "#/$defs/text", "maxLength": 100 },
-        "script": { "$ref": "#/$defs/text" },
-        "word_count": { "type": "integer", "minimum": 1 },
-        "estimated_duration_seconds": { "type": "integer", "minimum": 1 },
+        "title": {
+          "$ref": "#/$defs/text",
+          "maxLength": 100
+        },
+        "script": {
+          "$ref": "#/$defs/text"
+        },
+        "word_count": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "estimated_duration_seconds": {
+          "type": "integer",
+          "minimum": 1
+        },
         "characters": {
           "type": "array",
           "minItems": 2,
@@ -189,9 +286,14 @@
           "items": {
             "type": "object",
             "additionalProperties": false,
-            "required": ["name", "description"],
+            "required": [
+              "name",
+              "description"
+            ],
             "properties": {
-              "name": { "$ref": "#/$defs/text" },
+              "name": {
+                "$ref": "#/$defs/text"
+              },
               "description": {
                 "description": "Fixed visual description reused in every visual_prompt.",
                 "$ref": "#/$defs/text"
@@ -205,10 +307,17 @@
           "items": {
             "type": "object",
             "additionalProperties": false,
-            "required": ["word", "sentence"],
+            "required": [
+              "word",
+              "sentence"
+            ],
             "properties": {
-              "word": { "$ref": "#/$defs/text" },
-              "sentence": { "$ref": "#/$defs/text" }
+              "word": {
+                "$ref": "#/$defs/text"
+              },
+              "sentence": {
+                "$ref": "#/$defs/text"
+              }
             }
           }
         }
@@ -217,11 +326,21 @@
     "structure_section": {
       "type": "object",
       "additionalProperties": false,
-      "required": ["section", "start_time", "end_time"],
+      "required": [
+        "section",
+        "start_time",
+        "end_time"
+      ],
       "properties": {
-        "section": { "$ref": "#/$defs/section" },
-        "start_time": { "$ref": "#/$defs/timestamp" },
-        "end_time": { "$ref": "#/$defs/timestamp" }
+        "section": {
+          "$ref": "#/$defs/section"
+        },
+        "start_time": {
+          "$ref": "#/$defs/timestamp"
+        },
+        "end_time": {
+          "$ref": "#/$defs/timestamp"
+        }
       }
     },
     "scene": {
@@ -238,33 +357,62 @@
         "target_words"
       ],
       "properties": {
-        "scene_id": { "type": "integer", "minimum": 1 },
-        "section": { "$ref": "#/$defs/section" },
-        "start_time": { "$ref": "#/$defs/timestamp" },
-        "duration_seconds": { "type": "integer", "minimum": 2, "maximum": 60 },
-        "narration": { "$ref": "#/$defs/text" },
-        "on_screen_text": { "$ref": "#/$defs/text", "maxLength": 120 },
-        "visual_prompt": { "$ref": "#/$defs/text", "minLength": 40 },
+        "scene_id": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "section": {
+          "$ref": "#/$defs/section"
+        },
+        "start_time": {
+          "$ref": "#/$defs/timestamp"
+        },
+        "duration_seconds": {
+          "type": "integer",
+          "minimum": 2,
+          "maximum": 60
+        },
+        "narration": {
+          "$ref": "#/$defs/text"
+        },
+        "on_screen_text": {
+          "$ref": "#/$defs/text",
+          "maxLength": 120
+        },
+        "visual_prompt": {
+          "$ref": "#/$defs/text",
+          "minLength": 40
+        },
         "target_words": {
           "type": "array",
           "maxItems": 5,
           "uniqueItems": true,
-          "items": { "$ref": "#/$defs/text" }
+          "items": {
+            "$ref": "#/$defs/text"
+          }
         }
       }
     },
     "quiz_question": {
       "type": "object",
       "additionalProperties": false,
-      "required": ["question", "options", "answer"],
+      "required": [
+        "question",
+        "options",
+        "answer"
+      ],
       "properties": {
-        "question": { "$ref": "#/$defs/text" },
+        "question": {
+          "$ref": "#/$defs/text"
+        },
         "options": {
           "type": "array",
           "minItems": 2,
           "maxItems": 4,
           "uniqueItems": true,
-          "items": { "$ref": "#/$defs/text" }
+          "items": {
+            "$ref": "#/$defs/text"
+          }
         },
         "answer": {
           "description": "Must be exactly one of the options.",
@@ -275,18 +423,35 @@
     "youtube_metadata": {
       "type": "object",
       "additionalProperties": false,
-      "required": ["title", "description", "tags", "thumbnail_prompt"],
+      "required": [
+        "title",
+        "description",
+        "tags",
+        "thumbnail_prompt"
+      ],
       "properties": {
-        "title": { "$ref": "#/$defs/text", "maxLength": 100 },
-        "description": { "$ref": "#/$defs/text", "maxLength": 5000 },
+        "title": {
+          "$ref": "#/$defs/text",
+          "maxLength": 100
+        },
+        "description": {
+          "$ref": "#/$defs/text",
+          "maxLength": 5000
+        },
         "tags": {
           "type": "array",
           "minItems": 5,
           "maxItems": 20,
           "uniqueItems": true,
-          "items": { "$ref": "#/$defs/text", "maxLength": 30 }
+          "items": {
+            "$ref": "#/$defs/text",
+            "maxLength": 30
+          }
         },
-        "thumbnail_prompt": { "$ref": "#/$defs/text", "minLength": 40 }
+        "thumbnail_prompt": {
+          "$ref": "#/$defs/text",
+          "minLength": 40
+        }
       }
     }
   }

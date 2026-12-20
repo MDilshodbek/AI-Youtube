@@ -1,0 +1,14 @@
+# Narration settings (Phase 4, src/audio/voice.py). Safe to edit.
+
+voice:
+  model: voices/models/en_US-lessac-medium.onnx   # relative to the project root
+  length_scale: 1.08     # >1 speaks slower; slightly slower helps learners
+  volume: 1.0
+
+timing:                  # seconds
+  scene_lead_in: 0.5     # silence at the start of each scene (covers the transition)
+  sentence_pause: 0.35   # after a sentence
+  phrase_pause: 0.12     # after a line that ends mid-sentence
+  scene_tail: 0.6        # minimum silence after the narration, before the next scene
+  # A scene lasts max(planned duration_seconds, narration + lead-in + tail),
+  # so narration is never cut off.

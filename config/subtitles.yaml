@@ -1,0 +1,26 @@
+# Subtitle settings (Phase 5, src/subtitles/). Safe to edit.
+
+lines:
+  max_chars_per_line: 42   # common broadcast/YouTube readability limit
+  max_lines: 2
+timing:                    # seconds
+  min_cue_seconds: 1.0     # short cues are held a little longer (never overlapping the next)
+  linger_seconds: 0.3      # keep text on screen briefly after speech ends
+  min_gap_seconds: 0.05    # gap between consecutive cues
+checks:
+  silence_noise_db: -40    # quieter than this counts as silence
+  min_silence_seconds: 0.25
+  min_speech_overlap: 0.3  # a misaligned cue has ~0% speech; pauses inside a line are fine
+  max_unsubtitled_speech_seconds: 0.6
+
+# Burned-in style for the main video (libass force_style; sizes in 1080p pixels).
+style:
+  font: Segoe UI Semibold
+  font_size: 50
+  outline: 3
+  shadow: 1
+  margin_bottom: 70
+  primary_colour: "&H00FFFFFF"   # white (ASS &HAABBGGRR)
+  outline_colour: "&H00000000"   # black
+  box: true                      # semi-transparent box behind the text
+  box_colour: "&H80000000"

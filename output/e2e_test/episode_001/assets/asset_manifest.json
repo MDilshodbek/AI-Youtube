@@ -1,0 +1,240 @@
+{
+  "episode": 1,
+  "created_at": "2026-12-20T13:52:52+00:00",
+  "status": "incomplete",
+  "keywords_source": "heuristic",
+  "scenes": [
+    {
+      "scene_id": 1,
+      "section": "hook",
+      "duration_seconds": 12,
+      "requested_media_type": "video",
+      "queries_tried": [],
+      "status": "missing",
+      "primary": null,
+      "backups": [],
+      "note": "offline run: add a file to assets/manual/ or run with API keys"
+    },
+    {
+      "scene_id": 2,
+      "section": "hook",
+      "duration_seconds": 8,
+      "requested_media_type": "video",
+      "queries_tried": [],
+      "status": "missing",
+      "primary": null,
+      "backups": [],
+      "note": "offline run: add a file to assets/manual/ or run with API keys"
+    },
+    {
+      "scene_id": 3,
+      "section": "intro",
+      "duration_seconds": 20,
+      "requested_media_type": "video",
+      "queries_tried": [],
+      "status": "missing",
+      "primary": null,
+      "backups": [],
+      "note": "offline run: add a file to assets/manual/ or run with API keys"
+    },
+    {
+      "scene_id": 4,
+      "section": "vocabulary",
+      "duration_seconds": 22,
+      "requested_media_type": "image",
+      "queries_tried": [],
+      "status": "missing",
+      "primary": null,
+      "backups": [],
+      "note": "offline run: add a file to assets/manual/ or run with API keys"
+    },
+    {
+      "scene_id": 5,
+      "section": "vocabulary",
+      "duration_seconds": 23,
+      "requested_media_type": "image",
+      "queries_tried": [],
+      "status": "missing",
+      "primary": null,
+      "backups": [],
+      "note": "offline run: add a file to assets/manual/ or run with API keys"
+    },
+    {
+      "scene_id": 6,
+      "section": "vocabulary",
+      "duration_seconds": 22,
+      "requested_media_type": "image",
+      "queries_tried": [],
+      "status": "missing",
+      "primary": null,
+      "backups": [],
+      "note": "offline run: add a file to assets/manual/ or run with API keys"
+    },
+    {
+      "scene_id": 7,
+      "section": "vocabulary",
+      "duration_seconds": 23,
+      "requested_media_type": "image",
+      "queries_tried": [],
+      "status": "missing",
+      "primary": null,
+      "backups": [],
+      "note": "offline run: add a file to assets/manual/ or run with API keys"
+    },
+    {
+      "scene_id": 8,
+      "section": "vocabulary",
+      "duration_seconds": 22,
+      "requested_media_type": "image",
+      "queries_tried": [],
+      "status": "missing",
+      "primary": null,
+      "backups": [],
+      "note": "offline run: add a file to assets/manual/ or run with API keys"
+    },
+    {
+      "scene_id": 9,
+      "section": "vocabulary",
+      "duration_seconds": 23,
+      "requested_media_type": "image",
+      "queries_tried": [],
+      "status": "missing",
+      "primary": null,
+      "backups": [],
+      "note": "offline run: add a file to assets/manual/ or run with API keys"
+    },
+    {
+      "scene_id": 10,
+      "section": "vocabulary",
+      "duration_seconds": 22,
+      "requested_media_type": "image",
+      "queries_tried": [],
+      "status": "missing",
+      "primary": null,
+      "backups": [],
+      "note": "offline run: add a file to assets/manual/ or run with API keys"
+    },
+    {
+      "scene_id": 11,
+      "section": "vocabulary",
+      "duration_seconds": 23,
+      "requested_media_type": "image",
+      "queries_tried": [],
+      "status": "missing",
+      "primary": null,
+      "backups": [],
+      "note": "offline run: add a file to assets/manual/ or run with API keys"
+    },
+    {
+      "scene_id": 12,
+      "section": "vocabulary",
+      "duration_seconds": 22,
+      "requested_media_type": "image",
+      "queries_tried": [],
+      "status": "missing",
+      "primary": null,
+      "backups": [],
+      "note": "offline run: add a file to assets/manual/ or run with API keys"
+    },
+    {
+      "scene_id": 13,
+      "section": "vocabulary",
+      "duration_seconds": 23,
+      "requested_media_type": "image",
+      "queries_tried": [],
+      "status": "missing",
+      "primary": null,
+      "backups": [],
+      "note": "offline run: add a file to assets/manual/ or run with API keys"
+    },
+    {
+      "scene_id": 14,
+      "section": "story",
+      "duration_seconds": 30,
+      "requested_media_type": "video",
+      "queries_tried": [],
+      "status": "missing",
+      "primary": null,
+      "backups": [],
+      "note": "offline run: add a file to assets/manual/ or run with API keys"
+    },
+    {
+      "scene_id": 15,
+      "section": "story",
+      "duration_seconds": 30,
+      "requested_media_type": "video",
+      "queries_tried": [],
+      "status": "missing",
+      "primary": null,
+      "backups": [],
+      "note": "offline run: add a file to assets/manual/ or run with API keys"
+    },
+    {
+      "scene_id": 16,
+      "section": "story",
+      "duration_seconds": 30,
+      "requested_media_type": "video",
+      "queries_tried": [],
+      "status": "missing",
+      "primary": null,
+      "backups": [],
+      "note": "offline run: add a file to assets/manual/ or run with API keys"
+    },
+    {
+      "scene_id": 17,
+      "section": "story",
+      "duration_seconds": 30,
+      "requested_media_type": "video",
+      "queries_tried": [],
+      "status": "missing",
+      "primary": null,
+      "backups": [],
+      "note": "offline run: add a file to assets/manual/ or run with API keys"
+    },
+    {
+      "scene_id": 18,
+      "section": "story",
+      "duration_seconds": 30,
+      "requested_media_type": "video",
+      "queries_tried": [],
+      "status": "missing",
+      "primary": null,
+      "backups": [],
+      "note": "offline run: add a file to assets/manual/ or run with API keys"
+    },
+    {
+      "scene_id": 19,
+      "section": "story",
+      "duration_seconds": 30,
+      "requested_media_type": "video",
+      "queries_tried": [],
+      "status": "missing",
+      "primary": null,
+      "backups": [],
+      "note": "offline run: add a file to assets/manual/ or run with API keys"
+    },
+    {
+      "scene_id": 20,
+      "section": "recap_quiz",
+      "duration_seconds": 25,
+      "requested_media_type": "video",
+      "queries_tried": [],
+      "status": "missing",
+      "primary": null,
+      "backups": [],
+      "note": "offline run: add a file to assets/manual/ or run with API keys"
+    },
+    {
+      "scene_id": 21,
+      "section": "outro",
+      "duration_seconds": 10,
+      "requested_media_type": "video",
+      "queries_tried": [],
+      "status": "missing",
+      "primary": null,
+      "backups": [],
+      "note": "offline run: add a file to assets/manual/ or run with API keys"
+    }
+  ],
+  "credits": []
+}

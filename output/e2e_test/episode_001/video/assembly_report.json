@@ -1,0 +1,9 @@
+{
+  "music": "C:\\Users\\NOTE\\AppData\\Local\\Temp\\claude\\s\\036723962367\\scratchpad\\media\\music.wav",
+  "sound_effects": [],
+  "narration_mean_db": -19.7,
+  "music_mean_db": -44.4,
+  "music_below_narration_db": 24.7,
+  "mix_file": "audio/mix.wav",
+  "duration_seconds": 480.0
+}

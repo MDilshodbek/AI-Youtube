@@ -1,0 +1,60 @@
+# Visual asset settings (Phase 3, src/assets/). Safe to edit.
+
+providers:
+  pexels:
+    enabled: true
+  pixabay:
+    enabled: true
+
+search:
+  per_page: 15                # results per query and provider (Pixabay min 3, Pexels max 80)
+  max_queries_per_scene: 3    # primary query + up to 2 fallback queries
+  enough_candidates: 8        # stop trying fallback queries after this many usable results
+  safesearch: true
+  image_fallback_for_video: true   # also search images if no usable video is found
+
+http:
+  timeout_seconds: 20
+  max_retries: 4
+  backoff_seconds: 2          # doubles after each retry
+  max_wait_seconds: 120       # never wait longer than this for a rate limit
+
+cache:
+  directory: cache/asset_search    # relative to the project root
+  ttl_hours: 24                    # Pixabay requires 24 h caching
+
+media:
+  target_width: 1920
+  target_height: 1080
+  min_video_width: 1280
+  min_video_height: 720
+  max_video_width: 2560       # skip 4K renditions to save disk space
+  min_image_width: 1280       # Pixabay standard API accounts get images up to 1280 px
+  min_image_height: 720
+  pexels_image_width: 1920    # Pexels images are resized server-side to this width
+
+download:
+  backups_per_scene: 2
+  max_file_mb: 250
+  chunk_kb: 512
+
+ranking:
+  weights:
+    media_type: 3.0     # matches the requested video/image
+    orientation: 2.0    # close to 16:9 landscape
+    resolution: 2.0     # reaches 1920x1080
+    duration: 2.0       # video at least as long as the scene
+    keywords: 3.0       # must_have/query words found in tags, alt text or title
+    provider: 0.5       # provider_preference below
+  penalties:
+    avoid_term: 4.0     # each 'avoid' word (text, logo, ...) found in tags/title
+    reused: 3.0         # already used in another scene of this episode
+  provider_preference:
+    pexels: 1.0
+    pixabay: 0.8
+  min_score: 3.0        # candidates below this are not used
+  always_avoid: [text, logo, watermark, brand, trademark]
+
+keywords:
+  batch_size: 25        # scenes per LLM call
+  effort: low           # LLM effort for this simple extraction task

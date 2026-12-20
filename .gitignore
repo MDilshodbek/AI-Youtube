@@ -58,3 +58,21 @@ output/shorts/*
 # --- Kdenlive proxy and cache files ---
 *.kdenlive.bak
 proxy/
+
+# --- Stock search cache (Phase 3) ---
+cache/
+
+# --- Per-episode production files: media and renders (keep JSON, SRT, reports) ---
+output/episodes/*/assets/videos/
+output/episodes/*/assets/images/
+output/episodes/*/assets/backups/
+output/episodes/*/audio/
+output/episodes/*/video/clips/
+output/episodes/*/shorts/tmp/
+*.part
+*.jpg
+*.jpeg
+*.png
+!assets/**/*.jpg
+!assets/**/*.jpeg
+!assets/**/*.png

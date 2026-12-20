@@ -1,18 +1,29 @@
 # Dependencies for the project.
 # Versions match what is installed in .venv.
 # Add new packages here only when code actually starts using them.
+# System tools (not pip): FFmpeg + ffprobe on PATH; n8n for workflow automation.
 
 # Local neural text-to-speech for narration (voice models live in voices/models/)
 piper-tts==1.9.2
+numpy==2.5.5            # audio sample arrays (src/audio/voice.py)
 
 # Loads API keys and settings from the .env file
 python-dotenv==1.2.4
 
-# Claude API client for lesson generation (src/content/generator.py)
+# Settings in config/*.yaml
+PyYAML==6.0.5
+
+# Claude API client for lesson and keyword generation
 anthropic==2.23.0
 
-# JSON Schema validation of generated episodes (src/content/validator.py)
+# JSON Schema validation of episodes and asset manifests
 jsonschema==4.26.0
 
-# Test runner: python -m pytest
+# Pexels / Pixabay API calls and downloads (src/assets/)
+requests==2.34.2
+
+# Image verification (src/assets/verifier.py) and QC thumbnail checks
+pillow==13.0.0
+
+# Test runner: python -m pytest   (fast: python -m pytest -m "not slow")
 pytest==9.2.0

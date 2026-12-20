@@ -102,7 +102,7 @@ This example shows the expected quality. Its word is not in this episode.
 - Return only a single valid JSON object that matches the JSON Schema below. Do not use markdown code fences, and add no text before or after the object.
 - Use standard JSON: double quotes, no comments, no trailing commas. Escape double quotes inside strings as `\"`, and write line breaks inside strings as `\n`.
 - Fill every field. No string may be empty.
-- Set `schema_version` to "1.0", `episode` to the episode number, `level` to "{{target_level}}", `input_words` to the 5 words exactly as given, and `created_at` to an ISO 8601 date-time (e.g. "2026-01-01T00:00:00Z"). The program may overwrite these values.
+- Set `schema_version` to "1.0", `status` to "draft", `episode` to the episode number, `level` to "{{target_level}}", `input_words` to the 5 words exactly as given, and `created_at` to an ISO 8601 date-time (e.g. "2026-01-01T00:00:00Z"). The program may overwrite these values.
 
 # Self-check before you answer
 

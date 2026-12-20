@@ -1,0 +1,709 @@
+{
+  "episode": 1,
+  "sample_rate": 22050,
+  "fps": 30,
+  "total_seconds": 480.0,
+  "narration_file": "audio/narration.wav",
+  "scenes": [
+    {
+      "scene_id": 1,
+      "section": "hook",
+      "start": 0.0,
+      "length": 12.0,
+      "planned_seconds": 12,
+      "audio_file": "audio/scene_01.wav",
+      "cues": [
+        {
+          "start": 0.5,
+          "end": 3.472,
+          "text": "Imagine the most important job interview of your life."
+        },
+        {
+          "start": 3.822,
+          "end": 5.738,
+          "text": "Now imagine a parrot ruining it."
+        },
+        {
+          "start": 6.088,
+          "end": 6.935,
+          "text": "Or does it?"
+        }
+      ]
+    },
+    {
+      "scene_id": 2,
+      "section": "hook",
+      "start": 12.0,
+      "length": 8.0,
+      "planned_seconds": 8,
+      "audio_file": "audio/scene_02.wav",
+      "cues": [
+        {
+          "start": 12.5,
+          "end": 14.16,
+          "text": "Do you know these 5 words?"
+        },
+        {
+          "start": 14.51,
+          "end": 15.474,
+          "text": "Let's find out!"
+        }
+      ]
+    },
+    {
+      "scene_id": 3,
+      "section": "intro",
+      "start": 20.0,
+      "length": 20.0,
+      "planned_seconds": 20,
+      "audio_file": "audio/scene_03.wav",
+      "cues": [
+        {
+          "start": 20.5,
+          "end": 21.731,
+          "text": "Welcome to Day 1!"
+        },
+        {
+          "start": 22.081,
+          "end": 27.317,
+          "text": "Today's five words are: exhausted, awkward, generous, whisper, and stubborn."
+        },
+        {
+          "start": 27.667,
+          "end": 30.801,
+          "text": "Learn them now, and then hear all of them in a funny story."
+        }
+      ]
+    },
+    {
+      "scene_id": 4,
+      "section": "vocabulary",
+      "start": 40.0,
+      "length": 22.0,
+      "planned_seconds": 22,
+      "audio_file": "audio/scene_04.wav",
+      "cues": [
+        {
+          "start": 40.5,
+          "end": 42.671,
+          "text": "Word number one: exhausted."
+        },
+        {
+          "start": 43.021,
+          "end": 46.33,
+          "text": "Exhausted means extremely tired, with no energy left."
+        },
+        {
+          "start": 46.68,
+          "end": 49.025,
+          "text": "Say it with me: ig-ZAW-stid."
+        },
+        {
+          "start": 49.375,
+          "end": 50.478,
+          "text": "The h is silent!"
+        }
+      ]
+    },
+    {
+      "scene_id": 5,
+      "section": "vocabulary",
+      "start": 62.0,
+      "length": 23.0,
+      "planned_seconds": 23,
+      "audio_file": "audio/scene_05.wav",
+      "cues": [
+        {
+          "start": 62.5,
+          "end": 64.416,
+          "text": "Don't say very exhausted."
+        },
+        {
+          "start": 64.766,
+          "end": 66.507,
+          "text": "Say completely exhausted."
+        },
+        {
+          "start": 66.857,
+          "end": 70.979,
+          "text": "For example: After the long flight, we were too exhausted to unpack."
+        }
+      ]
+    },
+    {
+      "scene_id": 6,
+      "section": "vocabulary",
+      "start": 85.0,
+      "length": 22.0,
+      "planned_seconds": 22,
+      "audio_file": "audio/scene_06.wav",
+      "cues": [
+        {
+          "start": 85.5,
+          "end": 87.172,
+          "text": "Word number two: awkward."
+        },
+        {
+          "start": 87.522,
+          "end": 90.668,
+          "text": "Something awkward makes you feel uncomfortable or embarrassed."
+        },
+        {
+          "start": 91.018,
+          "end": 92.516,
+          "text": "Say it: AWK-werd."
+        },
+        {
+          "start": 92.866,
+          "end": 94.874,
+          "text": "Two syllables, and two w's."
+        }
+      ]
+    },
+    {
+      "scene_id": 7,
+      "section": "vocabulary",
+      "start": 107.0,
+      "length": 23.0,
+      "planned_seconds": 23,
+      "audio_file": "audio/scene_07.wav",
+      "cues": [
+        {
+          "start": 107.5,
+          "end": 109.88,
+          "text": "You know that moment when nobody talks?"
+        },
+        {
+          "start": 110.23,
+          "end": 111.739,
+          "text": "That's an awkward silence."
+        },
+        {
+          "start": 112.089,
+          "end": 116.362,
+          "text": "Another example: I felt awkward because I didn't know anyone at the party."
+        }
+      ]
+    },
+    {
+      "scene_id": 8,
+      "section": "vocabulary",
+      "start": 130.0,
+      "length": 22.0,
+      "planned_seconds": 22,
+      "audio_file": "audio/scene_08.wav",
+      "cues": [
+        {
+          "start": 130.5,
+          "end": 132.369,
+          "text": "Word number three: generous."
+        },
+        {
+          "start": 132.719,
+          "end": 136.144,
+          "text": "A generous person is happy to give money, time or help."
+        },
+        {
+          "start": 136.494,
+          "end": 137.969,
+          "text": "Say it: JEN-er-us."
+        },
+        {
+          "start": 138.319,
+          "end": 139.886,
+          "text": "The g sounds like j."
+        }
+      ]
+    },
+    {
+      "scene_id": 9,
+      "section": "vocabulary",
+      "start": 152.0,
+      "length": 23.0,
+      "planned_seconds": 23,
+      "audio_file": "audio/scene_09.wav",
+      "cues": [
+        {
+          "start": 152.5,
+          "end": 155.449,
+          "text": "Here's a useful phrase: it was generous of you."
+        },
+        {
+          "start": 155.799,
+          "end": 160.002,
+          "text": "For example: It was generous of you to drive me all the way to the airport."
+        }
+      ]
+    },
+    {
+      "scene_id": 10,
+      "section": "vocabulary",
+      "start": 175.0,
+      "length": 22.0,
+      "planned_seconds": 22,
+      "audio_file": "audio/scene_10.wav",
+      "cues": [
+        {
+          "start": 175.5,
+          "end": 177.346,
+          "text": "Word number four: whisper."
+        },
+        {
+          "start": 177.696,
+          "end": 180.645,
+          "text": "To whisper means to speak very, very quietly."
+        },
+        {
+          "start": 180.995,
+          "end": 183.073,
+          "text": "Say it softly: WIS-per."
+        },
+        {
+          "start": 183.423,
+          "end": 184.526,
+          "text": "The h is silent."
+        }
+      ]
+    },
+    {
+      "scene_id": 11,
+      "section": "vocabulary",
+      "start": 197.0,
+      "length": 23.0,
+      "planned_seconds": 23,
+      "audio_file": "audio/scene_11.wav",
+      "cues": [
+        {
+          "start": 197.5,
+          "end": 199.938,
+          "text": "Remember: you whisper something to someone."
+        },
+        {
+          "start": 200.288,
+          "end": 204.781,
+          "text": "For example: He leaned closer and whispered so he wouldn't wake the baby."
+        }
+      ]
+    },
+    {
+      "scene_id": 12,
+      "section": "vocabulary",
+      "start": 220.0,
+      "length": 22.0,
+      "planned_seconds": 22,
+      "audio_file": "audio/scene_12.wav",
+      "cues": [
+        {
+          "start": 220.5,
+          "end": 222.218,
+          "text": "Word number five: stubborn."
+        },
+        {
+          "start": 222.568,
+          "end": 224.913,
+          "text": "A stubborn person won't change their mind."
+        },
+        {
+          "start": 225.263,
+          "end": 226.587,
+          "text": "Say it: STUB-ern."
+        },
+        {
+          "start": 226.937,
+          "end": 228.237,
+          "text": "Stress the first part."
+        }
+      ]
+    },
+    {
+      "scene_id": 13,
+      "section": "vocabulary",
+      "start": 242.0,
+      "length": 23.0,
+      "planned_seconds": 23,
+      "audio_file": "audio/scene_13.wav",
+      "cues": [
+        {
+          "start": 242.5,
+          "end": 244.915,
+          "text": "Careful: stubborn is usually negative."
+        },
+        {
+          "start": 245.265,
+          "end": 248.713,
+          "text": "For example: He was too stubborn to ask for directions."
+        },
+        {
+          "start": 249.063,
+          "end": 250.909,
+          "text": "If it's a good thing, say determined."
+        }
+      ]
+    },
+    {
+      "scene_id": 14,
+      "section": "story",
+      "start": 265.0,
+      "length": 30.0,
+      "planned_seconds": 30,
+      "audio_file": "audio/scene_14.wav",
+      "cues": [
+        {
+          "start": 265.5,
+          "end": 269.018,
+          "text": "Mina had just moved into a tiny apartment above a bakery."
+        },
+        {
+          "start": 269.368,
+          "end": 274.662,
+          "text": "After carrying forty boxes up five flights of stairs, she was completely exhausted."
+        },
+        {
+          "start": 275.012,
+          "end": 277.694,
+          "text": "She fell onto the sofa and closed her eyes."
+        },
+        {
+          "start": 278.044,
+          "end": 281.422,
+          "text": "That was when a voice behind her said, Nice shoes."
+        },
+        {
+          "start": 281.772,
+          "end": 282.632,
+          "text": "Mina jumped."
+        },
+        {
+          "start": 282.982,
+          "end": 287.184,
+          "text": "On top of the fridge sat a large green parrot wearing a tiny red bow tie."
+        }
+      ]
+    },
+    {
+      "scene_id": 15,
+      "section": "story",
+      "start": 295.0,
+      "length": 30.0,
+      "planned_seconds": 30,
+      "audio_file": "audio/scene_15.wav",
+      "cues": [
+        {
+          "start": 295.5,
+          "end": 296.15,
+          "text": "Who are you?"
+        },
+        {
+          "start": 296.5,
+          "end": 297.266,
+          "text": "she asked."
+        },
+        {
+          "start": 297.616,
+          "end": 299.079,
+          "text": "Captain, it said."
+        },
+        {
+          "start": 299.429,
+          "end": 300.416,
+          "text": "I live here."
+        },
+        {
+          "start": 300.766,
+          "end": 301.463,
+          "text": "You're new."
+        },
+        {
+          "start": 301.813,
+          "end": 303.972,
+          "text": "The next morning, her neighbor, Mr."
+        },
+        {
+          "start": 304.322,
+          "end": 305.797,
+          "text": "Park, knocked on the door."
+        },
+        {
+          "start": 306.147,
+          "end": 309.212,
+          "text": "He had a very generous smile and a plate of warm bread."
+        },
+        {
+          "start": 309.562,
+          "end": 311.884,
+          "text": "Captain refused to leave, he said."
+        },
+        {
+          "start": 312.234,
+          "end": 313.488,
+          "text": "He is very stubborn."
+        }
+      ]
+    },
+    {
+      "scene_id": 16,
+      "section": "story",
+      "start": 325.0,
+      "length": 30.0,
+      "planned_seconds": 30,
+      "audio_file": "audio/scene_16.wav",
+      "cues": [
+        {
+          "start": 325.5,
+          "end": 328.426,
+          "text": "Last year we tried to put him in a travel cage."
+        },
+        {
+          "start": 328.776,
+          "end": 331.423,
+          "text": "He held onto the curtain rail for six hours."
+        },
+        {
+          "start": 331.773,
+          "end": 334.037,
+          "text": "So Mina and Captain became roommates."
+        },
+        {
+          "start": 334.387,
+          "end": 336.244,
+          "text": "It was a little awkward at first."
+        },
+        {
+          "start": 336.594,
+          "end": 339.775,
+          "text": "Captain sang along in the shower, louder and worse,"
+        },
+        {
+          "start": 339.895,
+          "end": 342.252,
+          "text": "and shouted Pizza when she called her mother."
+        }
+      ]
+    },
+    {
+      "scene_id": 17,
+      "section": "story",
+      "start": 355.0,
+      "length": 30.0,
+      "planned_seconds": 30,
+      "audio_file": "audio/scene_17.wav",
+      "cues": [
+        {
+          "start": 355.5,
+          "end": 358.786,
+          "text": "Then came the big day: an online job interview."
+        },
+        {
+          "start": 359.136,
+          "end": 362.27,
+          "text": "Please, she whispered, be quiet for thirty minutes."
+        },
+        {
+          "start": 362.62,
+          "end": 364.269,
+          "text": "I'll give you three grapes."
+        },
+        {
+          "start": 364.619,
+          "end": 366.093,
+          "text": "Captain looked at the grapes."
+        },
+        {
+          "start": 366.443,
+          "end": 367.929,
+          "text": "Captain looked at Mina."
+        },
+        {
+          "start": 368.279,
+          "end": 371.298,
+          "text": "Captain said nothing, which was very suspicious."
+        }
+      ]
+    },
+    {
+      "scene_id": 18,
+      "section": "story",
+      "start": 385.0,
+      "length": 30.0,
+      "planned_seconds": 30,
+      "audio_file": "audio/scene_18.wav",
+      "cues": [
+        {
+          "start": 385.5,
+          "end": 387.218,
+          "text": "The interview started well."
+        },
+        {
+          "start": 387.568,
+          "end": 388.416,
+          "text": "Then Ms."
+        },
+        {
+          "start": 388.766,
+          "end": 390.89,
+          "text": "Grant asked about her weaknesses."
+        },
+        {
+          "start": 391.24,
+          "end": 394.491,
+          "text": "A voice behind her shouted, She sings in the shower!"
+        },
+        {
+          "start": 394.841,
+          "end": 397.128,
+          "text": "There was a long, awkward silence."
+        },
+        {
+          "start": 397.478,
+          "end": 399.278,
+          "text": "Mina's face turned red."
+        },
+        {
+          "start": 399.628,
+          "end": 400.429,
+          "text": "Then Ms."
+        },
+        {
+          "start": 400.779,
+          "end": 402.114,
+          "text": "Grant started laughing."
+        },
+        {
+          "start": 402.464,
+          "end": 404.496,
+          "text": "I have a parrot too, she said."
+        },
+        {
+          "start": 404.846,
+          "end": 406.82,
+          "text": "He is the most stubborn bird in the world."
+        }
+      ]
+    },
+    {
+      "scene_id": 19,
+      "section": "story",
+      "start": 415.0,
+      "length": 30.0,
+      "planned_seconds": 30,
+      "audio_file": "audio/scene_19.wav",
+      "cues": [
+        {
+          "start": 415.5,
+          "end": 416.824,
+          "text": "Mina got the job."
+        },
+        {
+          "start": 417.174,
+          "end": 420.006,
+          "text": "That evening she was exhausted again, but happy."
+        },
+        {
+          "start": 420.356,
+          "end": 424.884,
+          "text": "She gave Captain five grapes instead of three, because she was feeling generous."
+        },
+        {
+          "start": 425.234,
+          "end": 427.011,
+          "text": "Captain ate them slowly."
+        },
+        {
+          "start": 427.361,
+          "end": 430.321,
+          "text": "Then he leaned close and whispered, Nice shoes."
+        }
+      ]
+    },
+    {
+      "scene_id": 20,
+      "section": "recap_quiz",
+      "start": 445.0,
+      "length": 25.0,
+      "planned_seconds": 25,
+      "audio_file": "audio/scene_20.wav",
+      "cues": [
+        {
+          "start": 445.5,
+          "end": 446.452,
+          "text": "Quiz time!"
+        },
+        {
+          "start": 446.802,
+          "end": 449.182,
+          "text": "After a marathon, you are completely..."
+        },
+        {
+          "start": 449.532,
+          "end": 450.391,
+          "text": "exhausted!"
+        },
+        {
+          "start": 450.741,
+          "end": 452.065,
+          "text": "A long silence is..."
+        },
+        {
+          "start": 452.415,
+          "end": 453.146,
+          "text": "awkward!"
+        },
+        {
+          "start": 453.496,
+          "end": 454.588,
+          "text": "Paying for dinner is..."
+        },
+        {
+          "start": 454.938,
+          "end": 455.611,
+          "text": "generous!"
+        },
+        {
+          "start": 455.961,
+          "end": 457.389,
+          "text": "In a library, you..."
+        },
+        {
+          "start": 457.739,
+          "end": 458.517,
+          "text": "whisper!"
+        },
+        {
+          "start": 458.867,
+          "end": 461.456,
+          "text": "And a person who never changes their mind is..."
+        },
+        {
+          "start": 461.806,
+          "end": 462.502,
+          "text": "stubborn!"
+        }
+      ]
+    },
+    {
+      "scene_id": 21,
+      "section": "outro",
+      "start": 470.0,
+      "length": 10.0,
+      "planned_seconds": 10,
+      "audio_file": "audio/scene_21.wav",
+      "cues": [
+        {
+          "start": 470.5,
+          "end": 471.824,
+          "text": "Now it's your turn!"
+        },
+        {
+          "start": 472.174,
+          "end": 475.668,
+          "text": "Write your own sentence with one of today's words in the comments,"
+        },
+        {
+          "start": 475.788,
+          "end": 477.611,
+          "text": "and subscribe for Day 2!"
+        }
+      ]
+    }
+  ]
+}

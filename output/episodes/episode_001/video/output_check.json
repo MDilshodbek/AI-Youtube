@@ -1,0 +1,10 @@
+{
+  "passed": false,
+  "checks": [
+    {
+      "check": "file exists",
+      "passed": false,
+      "detail": "C:\\AI-YouTube\\output\\episodes\\episode_001\\video\\episode_001.mp4 not found"
+    }
+  ]
+}

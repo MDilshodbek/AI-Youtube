@@ -1,0 +1,58 @@
+{
+  "title": "Day 3 memory challenge: episode 1",
+  "cards": [
+    {
+      "text": "DAY 3 MEMORY CHALLENGE",
+      "narration": "Day three challenge! Do you remember these words?"
+    },
+    {
+      "text": "Which word means: Extremely tired, with no energy left at all.",
+      "narration": "Which word means: Extremely tired, with no energy left at all.",
+      "extra_seconds": 2.0
+    },
+    {
+      "text": "EXHAUSTED",
+      "narration": "Exhausted!"
+    },
+    {
+      "text": "Which word means: Uncomfortable or embarrassing, so people don't know what to say or do.",
+      "narration": "Which word means: Uncomfortable or embarrassing, so people don't know what to say or do.",
+      "extra_seconds": 2.0
+    },
+    {
+      "text": "AWKWARD",
+      "narration": "Awkward!"
+    },
+    {
+      "text": "Which word means: Happy to give money, time or help to other people.",
+      "narration": "Which word means: Happy to give money, time or help to other people.",
+      "extra_seconds": 2.0
+    },
+    {
+      "text": "GENEROUS",
+      "narration": "Generous!"
+    },
+    {
+      "text": "Which word means: To speak very quietly, using your breath instead of your voice.",
+      "narration": "Which word means: To speak very quietly, using your breath instead of your voice.",
+      "extra_seconds": 2.0
+    },
+    {
+      "text": "WHISPER",
+      "narration": "Whisper!"
+    },
+    {
+      "text": "Which word means: Refusing to change your mind, even when you should.",
+      "narration": "Which word means: Refusing to change your mind, even when you should.",
+      "extra_seconds": 2.0
+    },
+    {
+      "text": "STUBBORN",
+      "narration": "Stubborn!"
+    },
+    {
+      "text": "How many did you get? Comment below!",
+      "narration": "How many did you get? Comment below!"
+    }
+  ]
+}

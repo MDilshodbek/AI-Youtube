@@ -6,7 +6,8 @@ Piper TTS, illustrated with stock media from Pexels and Pixabay, and assembled
 with FFmpeg. n8n coordinates the workflow; Kdenlive is available for optional
 manual edits.
 
-> Status: initial project structure. The production pipeline is not implemented yet.
+> Status: every stage is implemented and tested on a sample episode. Not yet tried with real
+> Claude, Pexels or Pixabay calls, or inside n8n.
 
 ## Technology stack
 
@@ -34,7 +35,7 @@ AI-YouTube/
 ├── voices/
 │   ├── models/            Downloaded Piper voice models (.onnx + .json)
 │   └── generated/         Generated narration audio
-├── episodes/              One folder per episode (day-001, day-002, ...)
+├── episodes/              Simple episode folders from `src.main new-episode` (day-001, ...)
 ├── src/
 │   ├── content/           LLM prompts, content generation, JSON validation
 │   ├── assets/            Visual asset search, download and organization
@@ -155,11 +156,100 @@ The generator retries up to 3 times, sending validation errors back to the model
 It never overwrites an existing episode JSON unless you pass `--overwrite`.
 If every attempt fails, the last raw response is saved to `output/episodes/failed/`.
 
+## Producing an episode (all stages)
+
+Each episode lives in its own folder, `output/episodes/episode_NNN/`:
+
+```text
+episode_001/
+├── request.json            the five words
+├── llm_prompt.txt          prompt to paste into ChatGPT/Claude (manual step)
+├── llm_response.txt        the pasted answer
+├── episode_001.json        the lesson (status: draft -> approved -> assets_ready)
+├── assets/                 videos/, images/, backups/, manual/, asset_manifest.json, credits.txt
+├── audio/                  scene_XX.wav, narration.wav, mix.wav, timeline.json
+├── subtitles/              episode_001.srt
+├── video/                  episode_001.mp4, thumbnail.jpg, youtube_description.txt, qc_frames/
+├── shorts/                 word_1_*.mp4 ... day3_memory_challenge.mp4, day7_review.mp4
+└── qc_report.md            quality-control checklist
+```
+
+Every stage is one command. Each prints one JSON line (`"ok": true/false`) and
+exits with code 1 on failure:
+
+```powershell
+python -m src.automation.pipeline new --words "Exhausted, Awkward, Generous, Whisper, Stubborn"   # -> episode N
+python -m src.automation.pipeline content   --episode 1   # API, or the manual ChatGPT step below
+python -m src.automation.pipeline validate  --episode 1   # add --approve to skip human review
+python -m src.automation.pipeline assets    --episode 1   # --offline, --allow-missing
+python -m src.automation.pipeline voice     --episode 1
+python -m src.automation.pipeline subtitles --episode 1
+python -m src.automation.pipeline assemble  --episode 1   # --music path\to\track.mp3
+python -m src.automation.pipeline check     --episode 1   # output checks + qc_report.md
+python -m src.automation.pipeline shorts    --episode 1
+python -m src.automation.pipeline notify    --episode 1
+```
+
+`new` never reuses an episode number, so running the workflow again never
+overwrites another episode.
+
+### Manual lesson content (ChatGPT, no API key)
+
+1. Run `content`: without an API key it writes `llm_prompt.txt` and stops.
+2. Paste that file into ChatGPT or claude.ai and save the whole answer as
+   `llm_response.txt` in the same folder. Code fences and leading text are fine.
+3. Run `content` again: the answer is validated and saved as a draft.
+4. Read the lesson, then approve it: `python -m src.content.approve --episode 1`.
+
+### Visual assets
+
+Needs `PEXELS_API_KEY` and/or `PIXABAY_API_KEY` in `.env`. Search queries come from
+Claude when credentials exist, otherwise from a simple keyword extractor. Results are
+cached for 24 hours in `cache/asset_search/`. To replace a scene's visual, put a file
+named `scene_07.mp4` (or `.jpg`) in `assets/manual/` and run `assets` and `assemble` again.
+Credits for the YouTube description are written to `assets/credits.txt` and
+`video/youtube_description.txt`.
+
+### Voice
+
+Piper voice `en_US-lessac-medium` (in `voices/models/`; settings in `config/audio.yaml`).
+To download it again:
+
+```powershell
+python -m piper_tts.download_voices en_US-lessac-medium --data-dir voices/models
+```
+
+### Music and sound effects
+
+Put licensed music in `assets/music/` (the first file is used, or pass `--music`) and
+sound effects named `whoosh.*` and `ding.*` in `assets/sound-effects/`. Both are
+optional. Levels are in `config/video.yaml`.
+
+### n8n
+
+Import `workflows/daily_vocabulary_production.json` in n8n (Workflows → Import from
+file). Edit the five words in the **Input Five Words** node and run it.
+
+- The workflow uses **Execute Command** nodes, which recent n8n versions disable by
+  default. Start n8n with `NODES_EXCLUDE="[]"` to enable them.
+- The commands use `cd /d C:\AI-YouTube`, so n8n must run on this Windows machine.
+- When a stage fails, n8n stops and shows the stage's error. The full log is in
+  `logs/pipeline.log`.
+
+### Quality control and Kdenlive
+
+`check` writes `qc_report.md`: automated results plus tick boxes for things a person
+must check (pronunciation, story, visuals, licences). For hand corrections, open the
+final video or the scene clips in `video/clips/` in Kdenlive (1920x1080, 30 fps project).
+
 ## Development commands
 
 ```powershell
-# Run all tests
+# Run all tests (about 7 minutes; renders small test videos)
 python -m pytest
+
+# Fast tests only (about 1.5 minutes)
+python -m pytest -m "not slow"
 
 # Show command-line help
 python -m src.main --help

@@ -1,0 +1,92 @@
+{
+  "passed": false,
+  "checks": [
+    {
+      "check": "file opens",
+      "passed": true,
+      "detail": "ffprobe read the file"
+    },
+    {
+      "check": "has video and audio",
+      "passed": true,
+      "detail": "video=True, audio=True"
+    },
+    {
+      "check": "resolution 1920x1080",
+      "passed": true,
+      "detail": "1920x1080"
+    },
+    {
+      "check": "30 fps",
+      "passed": true,
+      "detail": "30.000 fps"
+    },
+    {
+      "check": "H.264 video",
+      "passed": true,
+      "detail": "h264"
+    },
+    {
+      "check": "yuv420p pixels",
+      "passed": true,
+      "detail": "yuv420p"
+    },
+    {
+      "check": "AAC audio",
+      "passed": true,
+      "detail": "aac"
+    },
+    {
+      "check": "MP4 container",
+      "passed": true,
+      "detail": "mov,mp4,m4a,3gp,3g2,mj2"
+    },
+    {
+      "check": "duration matches timeline",
+      "passed": true,
+      "detail": "480.00 s vs 480.00 s"
+    },
+    {
+      "check": "duration close to target",
+      "passed": true,
+      "detail": "8.00 min (target 8 min ± 10%)"
+    },
+    {
+      "check": "audio and video same length (sync)",
+      "passed": true,
+      "detail": "video 480.00 s, audio 480.00 s"
+    },
+    {
+      "check": "no black segments",
+      "passed": true,
+      "detail": "0 black segment(s) ≥ 0.5 s: []"
+    },
+    {
+      "check": "every scene has a visual asset",
+      "passed": false,
+      "detail": "placeholder cards for scenes [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21]"
+    },
+    {
+      "check": "one clip per scene",
+      "passed": true,
+      "detail": "21 scenes"
+    },
+    {
+      "check": "narration present for every subtitle",
+      "passed": true,
+      "detail": "98 cues, no dead air"
+    }
+  ],
+  "qc_frames": [
+    "video/qc_frames/frame_01_0002.14s.jpg",
+    "video/qc_frames/frame_02_0089.25s.jpg",
+    "video/qc_frames/frame_03_0198.87s.jpg",
+    "video/qc_frames/frame_04_0297.03s.jpg",
+    "video/qc_frames/frame_05_0360.85s.jpg",
+    "video/qc_frames/frame_06_0418.74s.jpg"
+  ],
+  "manual_checks": [
+    "Open the video in a media player",
+    "Look at qc_frames/ to confirm subtitles are readable"
+  ]
+}

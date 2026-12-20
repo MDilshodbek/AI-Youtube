@@ -220,6 +220,7 @@ def apply_known_fields(data: dict, words: list[str], episode_number: int, level:
     so it does not depend on the model's arithmetic or clock.
     """
     data["schema_version"] = SCHEMA_VERSION
+    data["status"] = "draft"  # a person approves it later (src/content/approve.py)
     data["episode"] = episode_number
     data["level"] = level
     data["input_words"] = list(words)

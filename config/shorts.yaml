@@ -1,0 +1,46 @@
+# Shorts settings (Phase 9, src/video/shorts.py). Safe to edit. Sizes in pixels.
+
+size:
+  width: 1080
+  height: 1920
+fps: 30
+max_seconds: 60
+
+# YouTube's Shorts interface covers the top, the bottom (title, description)
+# and the right edge (like/comment buttons). All text must stay inside this area.
+safe_area:
+  top: 220
+  bottom: 480
+  left: 80
+  right: 160
+
+font_file: C:/Windows/Fonts/segoeuib.ttf
+char_width_ratio: 0.58     # average glyph width / font size, used to check text width
+
+title:                     # the word, at the top
+  font_size: 88
+  y: 240
+  max_chars: 14
+subtitle_line:             # respelling under the title
+  font_size: 54
+  y: 350
+  max_chars: 22
+foreground_y: 430          # top of the landscape video inside the vertical frame
+background_blur: 24
+
+subtitles:                 # ASS subtitles on a 1080x1920 canvas
+  font: Segoe UI Semibold
+  font_size: 58
+  max_chars_per_line: 22
+  margin_bottom: 500       # bottom of the subtitle block, from the bottom edge
+  box_colour: "&H80000000"
+
+cards:                     # Day 3 / Day 7 text cards
+  font_size: 72
+  max_chars: 17
+  min_seconds: 2.5
+  think_seconds: 2.0       # Day 3: time to guess before the answer (keep the Short under 60 s)
+
+cta:
+  text: "Watch the full lesson! Day {episode}: 5 words + a funny story"
+  narration: "Want more? Watch the full lesson, with a funny story, on our channel!"
